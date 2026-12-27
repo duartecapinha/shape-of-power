@@ -1,3 +1,15 @@
+# Source data and the panels made from it are not published (see README.md)
+data/processed/
+data/raw/*.xlsx
+data/raw/source_check/
+data/raw/modern/*
+!data/raw/modern/README.md
+# Holds individual values from the source data
+results/source_agreement/flags.csv
+# Generated figures
+figures/
+notebooks/exports/eda/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

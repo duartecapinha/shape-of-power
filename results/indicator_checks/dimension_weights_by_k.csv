@@ -1,0 +1,19 @@
+weights,k,states,jaccard,returns,five_lost,seeds_same,tier
+equal per indicator,2,58,0.0862,False,,10,ALG ARG AUL AUS BEL BNG BRA BUL CAN CHL CHN COL CUB CZE DEN DRV EGY FIN FRN GMY GRC HUN IND INS IRN IRQ ISR ITA JPN MAL MEX MOR NIG NOR NTH PAK PER PHI POL POR PRK ROK ROM RUS SAF SAU SIN SPN SWD SWZ THI TUR UAE UKG USA VEN YEM YUG
+equal per indicator,3,5,1.0,True,,10,CHN FRN RUS UKG USA
+equal per indicator,4,5,1.0,True,,10,CHN FRN RUS UKG USA
+equal per indicator,5,5,1.0,True,,10,CHN FRN RUS UKG USA
+equal per indicator,6,5,1.0,True,,8,CHN FRN RUS UKG USA
+equal per indicator,7,4,0.8,True,FRN,10,CHN RUS UKG USA
+equal per indicator,8,4,0.8,True,FRN,10,CHN RUS UKG USA
+equal per indicator,9,4,0.8,True,FRN,10,CHN RUS UKG USA
+equal per indicator,10,4,0.8,True,FRN,10,CHN RUS UKG USA
+equal per dimension,2,58,0.0862,False,,10,ALG ARG AUL AUS BEL BNG BRA BUL CAN CHL CHN COL CUB CZE DEN DRV EGY FIN FRN GMY GRC HUN IND INS IRN IRQ ISR ITA JPN MAL MEX MOR NIG NOR NTH PAK PER PHI POL POR PRK ROK ROM RUS SAF SAU SIN SPN SWD SWZ THI TUR UAE UKG USA VEN YUG ZIM
+equal per dimension,3,43,0.1163,False,,10,ALG ARG AUL AUS BEL BRA BUL CAN CHL CHN CZE DEN EGY FIN FRN GMY GRC HUN IND IRN ISR ITA JPN MEX NIG NOR NTH POL POR PRK ROK ROM RUS SAF SPN SWD SWZ THI TUR UKG USA VEN YUG
+equal per dimension,4,5,1.0,True,,10,CHN FRN RUS UKG USA
+equal per dimension,5,5,1.0,True,,10,CHN FRN RUS UKG USA
+equal per dimension,6,5,1.0,True,,10,CHN FRN RUS UKG USA
+equal per dimension,7,4,0.8,True,FRN,10,CHN RUS UKG USA
+equal per dimension,8,4,0.8,True,FRN,10,CHN RUS UKG USA
+equal per dimension,9,4,0.8,True,FRN,10,CHN RUS UKG USA
+equal per dimension,10,4,0.8,True,FRN,10,CHN RUS UKG USA

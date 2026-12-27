@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis it belongs to."
+title: "shape-of-power"
+type: software
+authors:
+  - family-names: Capinha
+    given-names: Duarte
+repository-code: "https://github.com/duartecapinha/shape-of-power"
+license: MIT
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's thesis"
+  title: "Make Polarity Quantifiable Again: A Machine Learning Approach"
+  authors:
+    - family-names: Capinha
+      given-names: Duarte
+  institution:
+    name: "Lusófona University"
+  year: 2026

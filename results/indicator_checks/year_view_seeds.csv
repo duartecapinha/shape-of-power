@@ -1,0 +1,17 @@
+countries,boundaries,seeds
+all observed (reference),"(1945, 1955, 1970, 1993, 2006)",50
+fixed 45,"(1940, 1945, 1955, 1970, 1993, 2006)",50
+no entrants after 1990,"(1945, 1955, 1970, 1993, 2006)",49
+fixed 36,"(1943, 1947, 1961, 1991, 2005)",46
+colonies out of GDP p.c. only,"(1945, 1954, 1961, 1977, 1994)",46
+state system only,"(1945, 1954, 1961, 1977, 1994)",42
+fixed per indicator,"(1943, 1947, 1970, 1993, 2005)",34
+fixed per indicator,"(1943, 1947, 1970, 1992, 2005)",15
+state system only,"(1945, 1955, 1961, 1977, 1994)",7
+fixed 36,"(1943, 1947, 1959, 1960, 1961, 1991, 2005)",3
+colonies out of GDP p.c. only,"(1945, 1955, 1961, 1977, 1994)",3
+fixed 36,"(1943, 1947, 1959, 1960, 1961, 1983, 1994)",1
+fixed per indicator,"(1943, 1947, 1970, 1993, 2006)",1
+state system only,"(1945, 1958, 1977, 1994, 2005)",1
+no entrants after 1990,"(1945, 1955, 1965, 1966, 1970, 1993, 2006)",1
+colonies out of GDP p.c. only,"(1945, 1958, 1977, 1994, 2005)",1

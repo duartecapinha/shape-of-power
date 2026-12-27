@@ -1,0 +1,244 @@
+code,CCode,country,region
+USA,2,United States of America,Western Offshoots
+CAN,20,Canada,Western Offshoots
+BHM,31,Bahamas,Latin America
+CUB,40,Cuba,Latin America
+CUB,40,Cuba,Latin America
+HAI,41,Haiti,Latin America
+HAI,41,Haiti,Latin America
+DOM,42,Dominican Republic,Latin America
+DOM,42,Dominican Republic,Latin America
+JAM,51,Jamaica,Latin America
+TRI,52,Trinidad and Tobago,Latin America
+BAR,53,Barbados,Latin America
+DMA,54,Dominica,Latin America
+GRN,55,Grenada,Latin America
+SLU,56,St. Lucia,Latin America
+SVG,57,St. Vincent and the Grenadines,Latin America
+AAB,58,Antigua & Barbuda,Latin America
+SKN,60,St. Kitts and Nevis,Latin America
+MEX,70,Mexico,Latin America
+BLZ,80,Belize,Latin America
+GUA,90,Guatemala,Latin America
+HON,91,Honduras,Latin America
+SAL,92,El Salvador,Latin America
+NIC,93,Nicaragua,Latin America
+COS,94,Costa Rica,Latin America
+PAN,95,Panama,Latin America
+COL,100,Colombia,Latin America
+VEN,101,Venezuela,Latin America
+GUY,110,Guyana,Latin America
+SUR,115,Suriname,Latin America
+ECU,130,Ecuador,Latin America
+PER,135,Peru,Latin America
+BRA,140,Brazil,Latin America
+BOL,145,Bolivia,Latin America
+PAR,150,Paraguay,Latin America
+PAR,150,Paraguay,Latin America
+CHL,155,Chile,Latin America
+ARG,160,Argentina,Latin America
+URU,165,Uruguay,Latin America
+UKG,200,United Kingdom,Western Europe
+IRE,205,Ireland,Western Europe
+NTH,210,Netherlands,Western Europe
+NTH,210,Netherlands,Western Europe
+BEL,211,Belgium,Western Europe
+BEL,211,Belgium,Western Europe
+LUX,212,Luxembourg,Western Europe
+LUX,212,Luxembourg,Western Europe
+FRN,220,France,Western Europe
+FRN,220,France,Western Europe
+MNC,221,Monaco,Western Europe
+LIE,223,Liechtenstein,Western Europe
+SWZ,225,Switzerland,Western Europe
+SPN,230,Spain,Western Europe
+AND,232,Andorra,Western Europe
+POR,235,Portugal,Western Europe
+HAN,240,Hanover,Western Europe
+BAV,245,Bavaria,Western Europe
+GMY,255,Germany,Western Europe
+GMY,255,Germany,Western Europe
+GFR,260,German Federal Republic,Western Europe
+GDR,265,German Democratic Republic,Western Europe
+BAD,267,Baden,Western Europe
+SAX,269,Saxony,Western Europe
+WRT,271,Wuerttemburg,Western Europe
+HSE,273,Hesse Electoral,Western Europe
+HSG,275,Hesse Grand Ducal,Western Europe
+MEC,280,Mecklenburg Schwerin,Western Europe
+POL,290,Poland,Eastern Europe
+POL,290,Poland,Eastern Europe
+AUH,300,Austria-Hungary,Eastern Europe
+AUS,305,Austria,Western Europe
+AUS,305,Austria,Western Europe
+HUN,310,Hungary,Eastern Europe
+CZE,315,Czechoslovakia,Eastern Europe
+CZE,315,Czechoslovakia,Eastern Europe
+CZR,316,Czech Republic,Eastern Europe
+SLO,317,Slovakia,Eastern Europe
+ITA,325,Italy,Western Europe
+PAP,327,Papal States,Western Europe
+SIC,329,Two Sicilies,Western Europe
+SNM,331,San Marino,Western Europe
+MOD,332,Modena,Western Europe
+PMA,335,Parma,Western Europe
+TUS,337,Tuscany,Western Europe
+MLT,338,Malta,Western Europe
+ALB,339,Albania,Eastern Europe
+ALB,339,Albania,Eastern Europe
+MNG,341,Montenegro,Eastern Europe
+MAC,343,Macedonia,Eastern Europe
+CRO,344,Croatia,Eastern Europe
+YUG,345,Yugoslavia,Eastern Europe
+YUG,345,Yugoslavia,Eastern Europe
+BOS,346,Bosnia and Herzegovina,Eastern Europe
+KOS,347,Kosovo,Eastern Europe
+SLV,349,Slovenia,Eastern Europe
+GRC,350,Greece,Eastern Europe
+GRC,350,Greece,Eastern Europe
+CYP,352,Cyprus,Eastern Europe
+BUL,355,Bulgaria,Eastern Europe
+MLD,359,Moldova,Eastern Europe
+ROM,360,Romania,Eastern Europe
+RUS,365,Russia,Eastern Europe
+EST,366,Estonia,Eastern Europe
+EST,366,Estonia,Eastern Europe
+LAT,367,Latvia,Eastern Europe
+LAT,367,Latvia,Eastern Europe
+LIT,368,Lithuania,Eastern Europe
+LIT,368,Lithuania,Eastern Europe
+UKR,369,Ukraine,Eastern Europe
+BLR,370,Belarus,Eastern Europe
+ARM,371,Armenia,Eastern Europe
+GRG,372,Georgia,Eastern Europe
+AZE,373,Azerbaijan,Eastern Europe
+FIN,375,Finland,Western Europe
+SWD,380,Sweden,Western Europe
+NOR,385,Norway,Western Europe
+NOR,385,Norway,Western Europe
+DEN,390,Denmark,Western Europe
+DEN,390,Denmark,Western Europe
+ICE,395,Iceland,Western Europe
+CAP,402,Cape Verde,Sub Saharan Africa
+STP,403,Sao Tome and Principe,Sub Saharan Africa
+GNB,404,Guinea-Bissau,Sub Saharan Africa
+EQG,411,Equatorial Guinea,Sub Saharan Africa
+GAM,420,Gambia,Sub Saharan Africa
+MLI,432,Mali,Sub Saharan Africa
+SEN,433,Senegal,Sub Saharan Africa
+BEN,434,Benin,Sub Saharan Africa
+MAA,435,Mauritania,Sub Saharan Africa
+NIR,436,Niger,Sub Saharan Africa
+CDI,437,Ivory Coast,Sub Saharan Africa
+GUI,438,Guinea,Sub Saharan Africa
+BFO,439,Burkina Faso,Sub Saharan Africa
+LBR,450,Liberia,Sub Saharan Africa
+SIE,451,Sierra Leone,Sub Saharan Africa
+GHA,452,Ghana,Sub Saharan Africa
+TOG,461,Togo,Sub Saharan Africa
+CAO,471,Cameroon,Sub Saharan Africa
+NIG,475,Nigeria,Sub Saharan Africa
+GAB,481,Gabon,Sub Saharan Africa
+CEN,482,Central African Republic,Sub Saharan Africa
+CHA,483,Chad,Sub Saharan Africa
+CON,484,Congo,Sub Saharan Africa
+DRC,490,Democratic Republic of the Congo,Sub Saharan Africa
+UGA,500,Uganda,Sub Saharan Africa
+KEN,501,Kenya,Sub Saharan Africa
+TAZ,510,Tanzania,Sub Saharan Africa
+ZAN,511,Zanzibar,Sub Saharan Africa
+BUI,516,Burundi,Sub Saharan Africa
+RWA,517,Rwanda,Sub Saharan Africa
+SOM,520,Somalia,Sub Saharan Africa
+DJI,522,Djibouti,Sub Saharan Africa
+ETH,530,Ethiopia,Sub Saharan Africa
+ETH,530,Ethiopia,Sub Saharan Africa
+ERI,531,Eritrea,Sub Saharan Africa
+ANG,540,Angola,Sub Saharan Africa
+MZM,541,Mozambique,Sub Saharan Africa
+ZAM,551,Zambia,Sub Saharan Africa
+ZIM,552,Zimbabwe,Sub Saharan Africa
+MAW,553,Malawi,Sub Saharan Africa
+SAF,560,South Africa,Sub Saharan Africa
+NAM,565,Namibia,Sub Saharan Africa
+LES,570,Lesotho,Sub Saharan Africa
+BOT,571,Botswana,Sub Saharan Africa
+SWA,572,Swaziland,Sub Saharan Africa
+MAG,580,Madagascar,Sub Saharan Africa
+COM,581,Comoros,Sub Saharan Africa
+MAS,590,Mauritius,Sub Saharan Africa
+SEY,591,Seychelles,Sub Saharan Africa
+MOR,600,Morocco,Middle East and North Africa
+MOR,600,Morocco,Middle East and North Africa
+ALG,615,Algeria,Middle East and North Africa
+TUN,616,Tunisia,Middle East and North Africa
+TUN,616,Tunisia,Middle East and North Africa
+LIB,620,Libya,Middle East and North Africa
+SUD,625,Sudan,Middle East and North Africa
+SSD,626,South Sudan,Middle East and North Africa
+IRN,630,Iran,Middle East and North Africa
+TUR,640,Turkey,Middle East and North Africa
+IRQ,645,Iraq,Middle East and North Africa
+EGY,651,Egypt,Middle East and North Africa
+EGY,651,Egypt,Middle East and North Africa
+SYR,652,Syria,Middle East and North Africa
+SYR,652,Syria,Middle East and North Africa
+LEB,660,Lebanon,Middle East and North Africa
+JOR,663,Jordan,Middle East and North Africa
+ISR,666,Israel,Middle East and North Africa
+SAU,670,Saudi Arabia,Middle East and North Africa
+YAR,678,Yemen Arab Republic,Middle East and North Africa
+YEM,679,Yemen,Middle East and North Africa
+YPR,680,Yemen People's Republic,Middle East and North Africa
+KUW,690,Kuwait,Middle East and North Africa
+BAH,692,Bahrain,Middle East and North Africa
+QAT,694,Qatar,Middle East and North Africa
+UAE,696,United Arab Emirates,Middle East and North Africa
+OMA,698,Oman,Middle East and North Africa
+AFG,700,Afghanistan,Middle East and North Africa
+TKM,701,Turkmenistan,Middle East and North Africa
+TAJ,702,Tajikistan,Middle East and North Africa
+KYR,703,Kyrgyzstan,Middle East and North Africa
+UZB,704,Uzbekistan,Middle East and North Africa
+KZK,705,Kazakhstan,Middle East and North Africa
+CHN,710,China,East Asia
+MON,712,Mongolia,East Asia
+TAW,713,Taiwan,East Asia
+KOR,730,Korea,East Asia
+PRK,731,North Korea,East Asia
+ROK,732,South Korea,East Asia
+JPN,740,Japan,East Asia
+JPN,740,Japan,East Asia
+IND,750,India,South and South East Asia
+BHU,760,Bhutan,South and South East Asia
+PAK,770,Pakistan,South and South East Asia
+BNG,771,Bangladesh,South and South East Asia
+MYA,775,Myanmar,South and South East Asia
+SRI,780,Sri Lanka,South and South East Asia
+MAD,781,Maldives,South and South East Asia
+NEP,790,Nepal,South and South East Asia
+THI,800,Thailand,South and South East Asia
+CAM,811,Cambodia,South and South East Asia
+LAO,812,Laos,South and South East Asia
+DRV,816,Vietnam,South and South East Asia
+RVN,817,Republic of Vietnam,South and South East Asia
+MAL,820,Malaysia,South and South East Asia
+SIN,830,Singapore,South and South East Asia
+BRU,835,Brunei,South and South East Asia
+PHI,840,Philippines,South and South East Asia
+INS,850,Indonesia,South and South East Asia
+ETM,860,East Timor,South and South East Asia
+AUL,900,Australia,Western Offshoots
+PNG,910,Papua New Guinea,Western Offshoots
+NEW,920,New Zealand,Western Offshoots
+VAN,935,Vanuatu,Western Offshoots
+SOL,940,Solomon Islands,Western Offshoots
+KIR,946,Kiribati,Western Offshoots
+TUV,947,Tuvalu,Western Offshoots
+FIJ,950,Fiji,Western Offshoots
+TON,955,Tonga,Western Offshoots
+NAU,970,Nauru,Western Offshoots
+MSI,983,Marshall Islands,Western Offshoots
+PAL,986,Palau,Western Offshoots
+FSM,987,Federated States of Micronesia,Western Offshoots
+WSM,990,Samoa,Western Offshoots

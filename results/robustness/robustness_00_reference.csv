@@ -1,0 +1,17 @@
+notebook,experiment,variant,view,finding,period,metric,value,threshold,passed,note
+robustness_00_reference,00,reference,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_00_reference,00,reference,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_00_reference,00,reference,country-year,F1,Post-Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_00_reference,00,reference,country-year,F1,Post-Cold War,tier_size,6.0,,,CHN FRN IND RUS UKG USA
+robustness_00_reference,00,reference,country-year,F2,Cold War,verdict,0.24755887917835473,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_00_reference,00,reference,country-year,F2,Cold War,pair_height,1.4270757666319318,,,
+robustness_00_reference,00,reference,country-year,F2,Cold War,final_height,5.7645913221468,,,
+robustness_00_reference,00,reference,country-period,F3,all,verdict,1.0,0.8,True,non_nuclear=[] added=[] dropped=[]
+robustness_00_reference,00,reference,country-period,F3,all,tier_size,13.0,,,
+robustness_00_reference,00,reference,year,F4,year view,verdict,2006.0,2004-2008,True,"kmeans boundaries=[1945, 1955, 1970, 1993, 2006]"
+robustness_00_reference,00,reference,country-year,F1,Cold War,members,5.0,,,CHN FRN RUS UKG USA
+robustness_00_reference,00,reference,country-year,F1,Post-Cold War,members,6.0,,,CHN FRN IND RUS UKG USA
+robustness_00_reference,00,reference,country-period,F3,all,members,13.0,,,CHN@Cold War;CHN@Post-Cold War;FRN@Cold War;FRN@Post-Cold War;IND@Post-Cold War;ISR@Post-Cold War;PAK@Post-Cold War;RUS@Cold War;RUS@Post-Cold War;UKG@Cold War;UKG@Post-Cold War;USA@Cold War;USA@Post-Cold War
+robustness_00_reference,00,reference,year,F4,year view,boundaries,5.0,,,1945 1955 1970 1993 2006
+robustness_00_reference,00,reference,all,info,country-period,selected_k,2.0,,,silhouette 0.3539
+robustness_00_reference,00,reference,all,info,year view,selected_k,3.0,,,silhouette maximum 0.5038; k = 6 is fixed on the plateau (0.4753)

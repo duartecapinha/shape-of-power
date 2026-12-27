@@ -1,0 +1,113 @@
+notebook,experiment,variant,view,finding,period,metric,value,threshold,passed,note
+robustness_03_stability,04,seeds_50,country-year,info,WWII,seed_min_ari,1.0,1.0,True,50/50 seeds identical; n_init=1 gives 4/50
+robustness_03_stability,04,seeds_50,country-year,info,Cold War,seed_min_ari,0.9992230774278016,1.0,False,27/50 seeds identical; n_init=1 gives 10/50
+robustness_03_stability,04,seeds_50,country-year,info,Post-Cold War,seed_min_ari,0.9865333618107904,1.0,False,32/50 seeds identical; n_init=1 gives 1/50
+robustness_03_stability,04,seeds_50,country-period,info,all,seed_min_ari,1.0,1.0,True,50/50 seeds identical; n_init=1 gives 18/50
+robustness_03_stability,04,seeds_50,country-year,info,all,seeds_F1_tier_unchanged,1.0,1.0,True,50/50 seeds give the reference F1 tier(s)
+robustness_03_stability,04,seeds_50,country-period,info,all,seeds_F3_tier_unchanged,1.0,1.0,True,50/50 seeds give the reference F3 tier(s)
+robustness_03_stability,04,subsample_80,country-year,F1,Cold War,verdict,0.92,0.8,True,share of 200 runs with Jaccard >= 0.8; median 1.000
+robustness_03_stability,04,subsample_80_hennig,country-year,F1,Cold War,verdict,0.9488677936340386,0.75,True,mean best-match Jaccard of the reference top tier over 200 runs
+robustness_03_stability,04,subsample_80,country-year,F1,Post-Cold War,verdict,0.68,0.8,False,share of 200 runs with Jaccard >= 0.8; median 1.000
+robustness_03_stability,04,subsample_80_hennig,country-year,F1,Post-Cold War,verdict,0.9208310091794306,0.75,True,mean best-match Jaccard of the reference top tier over 200 runs
+robustness_03_stability,04,subsample_80,country-year,F2,Cold War,verdict,0.9915254237288136,0.8,True,share of 118 runs with both US and USSR drawn; median ratio 0.269
+robustness_03_stability,04,subsample_80,country-period,F3,all,verdict,0.965,0.8,True,share of 200 runs with Jaccard >= 0.8 and all members nuclear
+robustness_03_stability,04,subsample_80_hennig,country-period,F3,all,verdict,0.9532152292152293,0.75,True,mean best-match Jaccard of the reference nuclear tier over 200 runs
+robustness_03_stability,04,subsample_80,country-year,info,WWII,hennig_tier_0,0.8768014366718847,,,p05 0.591; highly stable
+robustness_03_stability,04,subsample_80,country-year,info,WWII,hennig_tier_1,0.9051467042940825,,,p05 0.734; highly stable
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,hennig_tier_0,0.9575966814325693,,,p05 0.908; highly stable
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,hennig_tier_1,0.9626097944096184,,,p05 0.915; highly stable
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,hennig_tier_2,0.9488677936340386,,,p05 0.900; highly stable
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,hennig_tier_0,0.9651403374506361,,,p05 0.660; highly stable
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,hennig_tier_1,0.9669851685799591,,,p05 0.905; highly stable
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,hennig_tier_2,0.9615580781996996,,,p05 0.924; highly stable
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,hennig_tier_3,0.9208310091794306,,,p05 0.755; highly stable
+robustness_03_stability,04,subsample_80,country-period,info,all,hennig_tier_0,0.9195577242363864,,,p05 0.667; highly stable
+robustness_03_stability,04,subsample_80,country-period,info,all,hennig_tier_1,0.9712391758544058,,,p05 0.888; highly stable
+robustness_03_stability,04,subsample_80,country-period,info,all,hennig_tier_2,0.9829436039323147,,,p05 0.936; highly stable
+robustness_03_stability,04,subsample_80,country-period,info,all,hennig_tier_3,0.9532152292152293,,,p05 0.800; highly stable
+robustness_03_stability,04,subsample_80,country-year,info,WWII,k_selected_2,0.665,,,reference k = 2
+robustness_03_stability,04,subsample_80,country-year,info,WWII,k_selected_3,0.25,,,reference k = 2
+robustness_03_stability,04,subsample_80,country-year,info,WWII,k_selected_4,0.015,,,reference k = 2
+robustness_03_stability,04,subsample_80,country-year,info,WWII,k_selected_5,0.07,,,reference k = 2
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,k_selected_2,0.345,,,reference k = 3
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,k_selected_3,0.655,,,reference k = 3
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,k_selected_2,0.005,,,reference k = 4
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,k_selected_3,0.02,,,reference k = 4
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,k_selected_4,0.9,,,reference k = 4
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,k_selected_5,0.075,,,reference k = 4
+robustness_03_stability,04,subsample_80,country-period,info,all,k_selected_2,0.72,,,reference k = 4
+robustness_03_stability,04,subsample_80,country-period,info,all,k_selected_3,0.21,,,reference k = 4
+robustness_03_stability,04,subsample_80,country-period,info,all,k_selected_4,0.07,,,reference k = 4
+robustness_03_stability,04,subsample_80,country-period,info,all,sil_gap_k3_minus_k2_median,-0.010690121962931953,,,"p05 -0.0427, p95 +0.0006"
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,1.0,,,USA; in 165/165 runs; reference member True
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,1.0,,,UKG; in 158/158 runs; reference member True
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,1.0,,,RUS; in 148/148 runs; reference member True
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,1.0,,,CHN; in 165/165 runs; reference member True
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.9636363636363636,,,FRN; in 159/165 runs; reference member True
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.06289308176100629,,,TUR; in 10/159 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.06289308176100629,,,JPN; in 10/159 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.06172839506172839,,,AUS; in 10/162 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.059880239520958084,,,ISR; in 10/167 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.059880239520958084,,,GMY; in 10/167 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.05844155844155844,,,AUL; in 9/154 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.057692307692307696,,,ROK; in 9/156 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.055900621118012424,,,BEL; in 9/161 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.054878048780487805,,,ITA; in 9/164 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.05421686746987952,,,EGY; in 9/166 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.05389221556886228,,,NIG; in 9/167 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.05333333333333334,,,ALG; in 8/150 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.05263157894736842,,,IRN; in 9/171 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.05263157894736842,,,ROM; in 8/152 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.05228758169934641,,,VEN; in 8/153 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.05128205128205128,,,YUG; in 8/156 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.05128205128205128,,,SWZ; in 8/156 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.049689440993788817,,,BUL; in 8/161 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.049689440993788817,,,NOR; in 8/161 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.049079754601226995,,,HUN; in 8/163 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.04878048780487805,,,ARG; in 8/164 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.04878048780487805,,,CAN; in 8/164 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.048484848484848485,,,BRA; in 8/165 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.04678362573099415,,,POL; in 8/171 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.04678362573099415,,,IND; in 8/171 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.046052631578947366,,,SPN; in 7/152 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.0457516339869281,,,SWD; in 7/153 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.04516129032258064,,,NTH; in 7/155 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.0440251572327044,,,FIN; in 7/159 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.043478260869565216,,,MEX; in 7/161 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.04216867469879518,,,GRC; in 7/166 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.0379746835443038,,,SAF; in 6/158 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.03680981595092025,,,CZE; in 6/163 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.030864197530864196,,,DEN; in 5/162 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.030864197530864196,,,POR; in 5/162 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.029940119760479042,,,PRK; in 5/167 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.029940119760479042,,,CHL; in 5/167 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.02531645569620253,,,SIN; in 4/158 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.02531645569620253,,,THI; in 4/158 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.01875,,,PAK; in 3/160 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.018404907975460124,,,UAE; in 3/163 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.01282051282051282,,,INS; in 2/156 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.012738853503184714,,,DRV; in 2/157 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.012578616352201259,,,COL; in 2/159 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.00625,,,BNG; in 1/160 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Cold War,membership_confidence,0.006060606060606061,,,PER; in 1/165 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,membership_confidence,1.0,,,CHN; in 165/165 runs; reference member True
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,membership_confidence,1.0,,,FRN; in 165/165 runs; reference member True
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,membership_confidence,1.0,,,IND; in 171/171 runs; reference member True
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,membership_confidence,1.0,,,RUS; in 148/148 runs; reference member True
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,membership_confidence,1.0,,,UKG; in 158/158 runs; reference member True
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,membership_confidence,1.0,,,USA; in 165/165 runs; reference member True
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,membership_confidence,0.4491017964071856,,,ISR; in 75/167 runs; reference member False
+robustness_03_stability,04,subsample_80,country-year,info,Post-Cold War,membership_confidence,0.4375,,,PAK; in 70/160 runs; reference member False
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,1.0,,,CHN@Cold War; in 165/165 runs; reference member True
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,1.0,,,CHN@Post-Cold War; in 165/165 runs; reference member True
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,1.0,,,FRN@Cold War; in 165/165 runs; reference member True
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,1.0,,,FRN@Post-Cold War; in 165/165 runs; reference member True
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,1.0,,,RUS@Cold War; in 148/148 runs; reference member True
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,1.0,,,RUS@Post-Cold War; in 148/148 runs; reference member True
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,1.0,,,UKG@Cold War; in 158/158 runs; reference member True
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,1.0,,,UKG@Post-Cold War; in 158/158 runs; reference member True
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,1.0,,,USA@Cold War; in 165/165 runs; reference member True
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,1.0,,,USA@Post-Cold War; in 165/165 runs; reference member True
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,0.9941520467836257,,,IND@Post-Cold War; in 170/171 runs; reference member True
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,0.9,,,PAK@Post-Cold War; in 144/160 runs; reference member True
+robustness_03_stability,04,subsample_80,country-period,info,all,membership_confidence,0.49101796407185627,,,ISR@Post-Cold War; in 82/167 runs; reference member True

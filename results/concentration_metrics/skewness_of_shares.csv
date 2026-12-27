@@ -1,0 +1,21 @@
+indicator,measure,share,log1p_share,change
+GDP p.c.,top1,0.402,0.3795,-0.0224
+GDP p.c.,top2,0.7622,0.7146,-0.0476
+Mil. expend.,top1,0.2855,0.2089,-0.0766
+Mil. expend.,top2,0.1662,0.0793,-0.0869
+Nuclear,top1,-0.7476,-1.3318,-0.5843
+Nuclear,top2,-3.0413,-3.0663,-0.025
+Imports,top1,0.9975,0.9156,-0.0819
+Imports,top2,1.7649,1.6231,-0.1418
+Exports,top1,2.3683,2.1708,-0.1976
+Exports,top2,2.1459,1.9772,-0.1687
+Mil. personnel,top1,0.7568,0.706,-0.0508
+Mil. personnel,top2,0.2925,0.2008,-0.0916
+Steel,top1,0.6831,0.5851,-0.098
+Steel,top2,0.4236,0.2921,-0.1316
+Energy,top1,0.9574,0.8751,-0.0822
+Energy,top2,0.718,0.6354,-0.0826
+Population,top1,1.9431,1.8851,-0.058
+Population,top2,1.8937,1.8705,-0.0233
+Urban pop.,top1,1.5907,1.4936,-0.0971
+Urban pop.,top2,0.8598,0.7914,-0.0684

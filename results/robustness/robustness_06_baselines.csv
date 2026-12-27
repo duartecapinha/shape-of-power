@@ -1,0 +1,10 @@
+notebook,experiment,variant,view,finding,period,metric,value,threshold,passed,note
+robustness_06_baselines,06,b1_cinc,year,info,all years,share_years_threshold_changes_count,1.0,,,"thresholds [0.05, 0.1, 0.15]; max spread 5 poles"
+robustness_06_baselines,06,b2_military_expenditure,year,info,all years,share_years_threshold_changes_count,0.72,,,"thresholds [0.05, 0.1, 0.15]; max spread 3 poles"
+robustness_06_baselines,06,b2_total_gdp,year,info,all years,share_years_threshold_changes_count,1.0,,,"thresholds [0.05, 0.1, 0.15]; max spread 6 poles"
+robustness_06_baselines,06,b1_cinc,year,info,year view,dynp_break_2004_2008,2007.0,2004-2008,True,"dynp l2 n_bkps=5 on standardised top-1/top-2 shares; breaks=[1944, 1955, 1960, 1971, 2007]"
+robustness_06_baselines,06,b2_military_expenditure,year,info,year view,dynp_break_2004_2008,2004.0,2004-2008,True,"dynp l2 n_bkps=5 on standardised top-1/top-2 shares; breaks=[1951, 1960, 1970, 1992, 2004]"
+robustness_06_baselines,06,b2_total_gdp,year,info,year view,dynp_break_2004_2008,2006.0,2004-2008,True,"dynp l2 n_bkps=5 on standardised top-1/top-2 shares; breaks=[1944, 1950, 1955, 1970, 2006]"
+robustness_06_baselines,06,b1_cinc,country-year,info,Cold War,spearman_cinc_gap_vs_profile,0.560737812911726,,,45 pairs of the top 10 Cold War CINC states
+robustness_06_baselines,06,b1_cinc,country-year,info,Cold War,us_ussr_rank_cinc_gap,20.0,,,CINC gap 0.0294; rank 1 = smallest gap
+robustness_06_baselines,06,b1_cinc,country-year,info,Cold War,us_ussr_rank_profile,5.0,,,profile distance 1.427; rank 1 = most similar

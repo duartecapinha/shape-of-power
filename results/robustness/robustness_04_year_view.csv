@@ -1,0 +1,44 @@
+notebook,experiment,variant,view,finding,period,metric,value,threshold,passed,note
+robustness_04_year_view,05,pelt_l2_x0.25,year,F4,year view,verdict,2007.0,2004-2008,True,"pelt l2 pen=0.297 boundaries=[1945, 1951, 1956, 1961, 1970, 1976, 1984, 1992, 1997, 2002, 2007]"
+robustness_04_year_view,05,pelt_l2_x0.5,year,F4,year view,verdict,2008.0,2004-2008,True,"pelt l2 pen=0.593 boundaries=[1945, 1951, 1956, 1961, 1970, 1976, 1984, 1992, 1997, 2002, 2008]"
+robustness_04_year_view,05,pelt_l2_x1,year,F4,year view,verdict,2008.0,2004-2008,True,"pelt l2 pen=1.186 boundaries=[1945, 1951, 1956, 1961, 1970, 1976, 1984, 1992, 1997, 2002, 2008]"
+robustness_04_year_view,05,pelt_l2_x2,year,F4,year view,verdict,2008.0,2004-2008,True,"pelt l2 pen=2.373 boundaries=[1945, 1951, 1956, 1961, 1970, 1976, 1984, 1992, 1997, 2002, 2008]"
+robustness_04_year_view,05,pelt_l2_x4,year,F4,year view,verdict,2008.0,2004-2008,True,"pelt l2 pen=4.745 boundaries=[1945, 1951, 1956, 1961, 1970, 1983, 1992, 1997, 2002, 2008]"
+robustness_04_year_view,05,dynp_l2,year,F4,year view,verdict,2006.0,2004-2008,True,"dynp l2 n_bkps=5 boundaries=[1945, 1955, 1970, 1993, 2006]"
+robustness_04_year_view,05,pelt_clinear_x0.25,year,F4,year view,verdict,2005.0,2004-2008,True,"pelt clinear pen=0.297 boundaries=[1944, 1950, 1955, 1960, 1965, 1970, 1975, 1982, 1987, 1993, 2000, 2005, 2010]"
+robustness_04_year_view,05,pelt_clinear_x0.5,year,F4,year view,verdict,2005.0,2004-2008,True,"pelt clinear pen=0.593 boundaries=[1944, 1950, 1955, 1960, 1965, 1970, 1975, 1982, 1987, 1993, 2000, 2005, 2010]"
+robustness_04_year_view,05,pelt_clinear_x1,year,F4,year view,verdict,2005.0,2004-2008,True,"pelt clinear pen=1.186 boundaries=[1944, 1950, 1955, 1960, 1965, 1970, 1975, 1982, 1987, 1993, 2000, 2005, 2010]"
+robustness_04_year_view,05,pelt_clinear_x2,year,F4,year view,verdict,2005.0,2004-2008,True,"pelt clinear pen=2.373 boundaries=[1944, 1950, 1955, 1960, 1965, 1971, 1981, 1987, 1993, 2000, 2005, 2010]"
+robustness_04_year_view,05,pelt_clinear_x4,year,F4,year view,verdict,2005.0,2004-2008,True,"pelt clinear pen=4.745 boundaries=[1944, 1950, 1955, 1962, 1982, 1987, 1993, 2000, 2005, 2010]"
+robustness_04_year_view,05,dynp_clinear,year,F4,year view,verdict,,2004-2008,False,"dynp clinear n_bkps=5 boundaries=[1944, 1952, 1962, 1992, 1998]"
+robustness_04_year_view,05,dynp_l2,year,info,year view,kmeans_boundaries_matched_2y,5.0,,,"dynp=[1945, 1955, 1970, 1993, 2006] kmeans=[1945, 1955, 1970, 1993, 2006]"
+robustness_04_year_view,05,dynp_clinear,year,info,year view,kmeans_boundaries_matched_2y,2.0,,,"dynp=[1944, 1952, 1962, 1992, 1998] kmeans=[1945, 1955, 1970, 1993, 2006]"
+robustness_04_year_view,05,null_ar1,year,info,year view,null_dynp_r2,0.863734429957215,0.8440819606128254,True,surrogate median 0.7480; share >= real 0.025
+robustness_04_year_view,05,null_ar1,year,info,year view,null_kmeans_r2,0.863734429957215,0.8562653378547774,True,surrogate median 0.7760; share >= real 0.035
+robustness_04_year_view,05,null_ar1,year,info,year view,null_kmeans_contiguous_share,0.025,,,real contiguous = True
+robustness_04_year_view,04,seeds_50,year,F4,year view,verdict,1.0,0.8,True,share of seeds with a boundary in 2004-2008; 50/50 identical boundaries
+robustness_04_year_view,04,seeds_50,year,info,year view,seeds_identical_boundaries,1.0,1.0,True,
+robustness_04_year_view,04,subsample_80,year,F4,year view,verdict,0.725,0.8,False,share of 200 runs with a boundary in 2004-2008 at k = 6
+robustness_04_year_view,04,subsample_80,year,info,year view,k_selected_2,0.56,,,reference k = 6
+robustness_04_year_view,04,subsample_80,year,info,year view,k_selected_3,0.05,,,reference k = 6
+robustness_04_year_view,04,subsample_80,year,info,year view,k_selected_4,0.06,,,reference k = 6
+robustness_04_year_view,04,subsample_80,year,info,year view,k_selected_5,0.09,,,reference k = 6
+robustness_04_year_view,04,subsample_80,year,info,year view,k_selected_6,0.085,,,reference k = 6
+robustness_04_year_view,04,subsample_80,year,info,year view,k_selected_7,0.01,,,reference k = 6
+robustness_04_year_view,04,subsample_80,year,info,year view,k_selected_8,0.145,,,reference k = 6
+robustness_04_year_view,04,drop_GDP_pc,year,F4,year view,verdict,2005.0,2004-2008,True,"kmeans boundaries=[1945, 1955, 1970, 1994, 2005] dropped GDP p.c."
+robustness_04_year_view,04,drop_Mil_expend,year,F4,year view,verdict,2006.0,2004-2008,True,"kmeans boundaries=[1945, 1955, 1974, 1994, 2006] dropped Mil. expend."
+robustness_04_year_view,04,drop_Nuclear,year,F4,year view,verdict,2007.0,2004-2008,True,"kmeans boundaries=[1951, 1960, 1974, 1975, 1976, 1993, 2007] dropped Nuclear"
+robustness_04_year_view,04,drop_Imports,year,F4,year view,verdict,,2004-2008,False,"kmeans boundaries=[1945, 1958, 1970, 1994, 1995, 2002] dropped Imports"
+robustness_04_year_view,04,drop_Exports,year,F4,year view,verdict,2006.0,2004-2008,True,"kmeans boundaries=[1945, 1956, 1970, 1993, 2006] dropped Exports"
+robustness_04_year_view,04,drop_Mil_personnel,year,F4,year view,verdict,2006.0,2004-2008,True,"kmeans boundaries=[1945, 1955, 1970, 1994, 2006] dropped Mil. personnel"
+robustness_04_year_view,04,drop_Steel,year,F4,year view,verdict,,2004-2008,False,"kmeans boundaries=[1945, 1954, 1961, 1974, 1994] dropped Steel"
+robustness_04_year_view,04,drop_Energy,year,F4,year view,verdict,2006.0,2004-2008,True,"kmeans boundaries=[1945, 1955, 1965, 1966, 1970, 1993, 2006] dropped Energy"
+robustness_04_year_view,04,drop_Population,year,F4,year view,verdict,2006.0,2004-2008,True,"kmeans boundaries=[1945, 1955, 1970, 1993, 2006] dropped Population"
+robustness_04_year_view,04,drop_Urban_pop,year,F4,year view,verdict,2005.0,2004-2008,True,"kmeans boundaries=[1945, 1957, 1970, 1984, 2005] dropped Urban pop."
+robustness_04_year_view,07,total_gdp,year,F4,year view,verdict,2005.0,2004-2008,True,"kmeans boundaries=[1945, 1955, 1970, 1994, 2005]"
+robustness_04_year_view,08,prewar_nuclear_median,year,F4,year view,verdict,2005.0,2004-2008,True,"kmeans boundaries=[1950, 1958, 1971, 1994, 2005]"
+robustness_04_year_view,08,prewar_nuclear_median,year,info,year view,first_boundary,1950.0,,,first cluster 1939-1949; reference first boundary 1945
+robustness_04_year_view,08,cap_3,year,F4,year view,verdict,2006.0,2004-2008,True,"kmeans boundaries=[1945, 1955, 1970, 1993, 2006]"
+robustness_04_year_view,08,cap_5,year,F4,year view,verdict,2006.0,2004-2008,True,"kmeans boundaries=[1945, 1955, 1970, 1993, 2006]"
+robustness_04_year_view,08,complete_cases,year,F4,year view,verdict,,2004-2008,False,"kmeans boundaries=[1941, 1942, 1943, 1947, 1957, 1970, 1994]"

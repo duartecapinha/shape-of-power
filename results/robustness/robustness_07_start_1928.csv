@@ -1,0 +1,61 @@
+notebook,experiment,variant,view,finding,period,metric,value,threshold,passed,note
+robustness_07_start_1928,10,panel_1928,all,info,1928-1938,cow_members_outside_country_set,0.0,,,COW system members of 1928 to 1938 that the reference country set leaves out
+robustness_07_start_1928,10,panel_1928,all,info,1939-2014,raw_rows_only_in_reference,18.0,,,AUS 1939-1954; ETH 1939-1940
+robustness_07_start_1928,10,panel_1928,all,info,1939-2014,raw_cells_differing,0.0,,,
+robustness_07_start_1928,10,panel_1928,all,info,1939-2014,interpolated_cells_filled_only_in_new,80.0,,,"12 countries; none lost, none changed"
+robustness_07_start_1928,10,panel_1928,all,info,1939-1945,complete_country_years,325.0,,,reference 311
+robustness_07_start_1928,10,panel_1928,all,info,1939-2014,complete_country_years_gained,26.0,,,ALB CZE MYA NIC SWD THI
+robustness_07_start_1928,10,panel_1928,country-year,info,1928,cinc_held_by_complete_rows,0.824,,,weakest indicator share 0.584
+robustness_07_start_1928,10,panel_1928,country-year,info,1929,cinc_held_by_complete_rows,0.977,,,weakest indicator share 0.95
+robustness_07_start_1928,10,panel_1928,country-year,info,1938,cinc_held_by_complete_rows,0.977,,,weakest indicator share 0.955
+robustness_07_start_1928,10,overlap_1939_2014,all,info,Cold War,F1_verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_07_start_1928,10,overlap_1939_2014,all,info,Cold War,F1_tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_07_start_1928,10,overlap_1939_2014,all,info,Post-Cold War,F1_verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_07_start_1928,10,overlap_1939_2014,all,info,Post-Cold War,F1_tier_size,6.0,,,CHN FRN IND RUS UKG USA
+robustness_07_start_1928,10,overlap_1939_2014,all,info,Cold War,F2_verdict,0.24696513084946148,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_07_start_1928,10,overlap_1939_2014,all,info,Cold War,F2_pair_height,1.4253057594705913,,,
+robustness_07_start_1928,10,overlap_1939_2014,all,info,Cold War,F2_final_height,5.771283397652569,,,
+robustness_07_start_1928,10,overlap_1939_2014,all,info,all,F3_verdict,1.0,0.8,True,non_nuclear=[] added=[] dropped=[]
+robustness_07_start_1928,10,overlap_1939_2014,all,info,all,F3_tier_size,13.0,,,
+robustness_07_start_1928,10,overlap_1939_2014,all,info,year view,F4_verdict,2006.0,2004-2008,True,"kmeans boundaries=[1945, 1955, 1970, 1993, 2006]"
+robustness_07_start_1928,10,year_view_k6,year,info,year view,F4_verdict,,2004-2008,False,"kmeans boundaries=[1941, 1950, 1960, 1974, 1994]"
+robustness_07_start_1928,10,year_view_k6,year,info,year view,boundaries,5.0,,,1941 1950 1960 1974 1994
+robustness_07_start_1928,10,year_view_k6,year,info,year view,reference_boundaries_matched_2y,1.0,5,False,"matched=[1993] lost=[1945, 1955, 1970, 2006]"
+robustness_07_start_1928,10,year_view_k6,year,info,1928-1938,early_years_regime,1940.0,,,own; first regime 1928 to 1940
+robustness_07_start_1928,10,year_view_k6,year,info,year view,silhouette,0.45482827151213645,,,5 PCs
+robustness_07_start_1928,10,year_view_k7,year,info,year view,F4_verdict,2007.0,2004-2008,True,"kmeans boundaries=[1941, 1950, 1960, 1974, 1993, 2007]"
+robustness_07_start_1928,10,year_view_k7,year,info,year view,boundaries,6.0,,,1941 1950 1960 1974 1993 2007
+robustness_07_start_1928,10,year_view_k7,year,info,year view,reference_boundaries_matched_2y,2.0,5,False,"matched=[1993, 2006] lost=[1945, 1955, 1970]"
+robustness_07_start_1928,10,year_view_k7,year,info,1928-1938,early_years_regime,1940.0,,,own; first regime 1928 to 1940
+robustness_07_start_1928,10,year_view_k7,year,info,year view,silhouette,0.48409477766968867,,,5 PCs
+robustness_07_start_1928,10,year_view_dynp_l2_k6,year,info,year view,F4_verdict,,2004-2008,False,"dynp l2 boundaries=[1941, 1950, 1960, 1973, 1994]"
+robustness_07_start_1928,10,year_view_dynp_l2_k6,year,info,year view,boundaries,5.0,,,1941 1950 1960 1973 1994
+robustness_07_start_1928,10,year_view_dynp_l2_k6,year,info,year view,reference_boundaries_matched_2y,1.0,5,False,"matched=[1993] lost=[1945, 1955, 1970, 2006]"
+robustness_07_start_1928,10,year_view_dynp_l2_k6,year,info,year view,kmeans_boundaries_matched_2y,5.0,5,,"dynp=[1941, 1950, 1960, 1973, 1994] kmeans=[1941, 1950, 1960, 1974, 1994]"
+robustness_07_start_1928,10,year_view_dynp_l2_k7,year,info,year view,F4_verdict,2007.0,2004-2008,True,"dynp l2 boundaries=[1941, 1950, 1960, 1973, 1993, 2007]"
+robustness_07_start_1928,10,year_view_dynp_l2_k7,year,info,year view,boundaries,6.0,,,1941 1950 1960 1973 1993 2007
+robustness_07_start_1928,10,year_view_dynp_l2_k7,year,info,year view,reference_boundaries_matched_2y,2.0,5,False,"matched=[1993, 2006] lost=[1945, 1955, 1970]"
+robustness_07_start_1928,10,year_view_dynp_l2_k7,year,info,year view,kmeans_boundaries_matched_2y,6.0,6,,"dynp=[1941, 1950, 1960, 1973, 1993, 2007] kmeans=[1941, 1950, 1960, 1974, 1993, 2007]"
+robustness_07_start_1928,10,reference_no_nuclear_k6,year,info,year view,boundaries,7.0,,,1951 1960 1974 1975 1976 1993 2007
+robustness_07_start_1928,10,reference_no_nuclear_k6,year,info,year view,boundaries_kept_without_nuclear_2y,2.0,5,,"kept=[1993, 2006] of [1945, 1955, 1970, 1993, 2006]"
+robustness_07_start_1928,10,year_view_no_nuclear_k6,year,info,year view,boundaries,8.0,,,1941 1948 1950 1960 1974 1975 1976 1994
+robustness_07_start_1928,10,year_view_no_nuclear_k6,year,info,year view,boundaries_kept_without_nuclear_2y,4.0,4,,"kept=[1950, 1960, 1974, 1994] of [1950, 1960, 1974, 1994]"
+robustness_07_start_1928,10,year_view_no_nuclear_k6,year,info,year view,boundaries_in_reference_without_nuclear_2y,4.0,4,,"found=[1950, 1960, 1974, 1994] of [1950, 1960, 1974, 1994]; reference without warheads [1951, 1960, 1974, 1975, 1976, 1993, 2007]"
+robustness_07_start_1928,10,year_view_no_nuclear_k7,year,info,year view,boundaries,9.0,,,1941 1948 1950 1960 1974 1975 1976 1993 2007
+robustness_07_start_1928,10,year_view_no_nuclear_k7,year,info,year view,boundaries_kept_without_nuclear_2y,5.0,5,,"kept=[1950, 1960, 1974, 1993, 2007] of [1950, 1960, 1974, 1993, 2007]"
+robustness_07_start_1928,10,year_view_no_nuclear_k7,year,info,year view,boundaries_in_reference_without_nuclear_2y,5.0,5,,"found=[1950, 1960, 1974, 1993, 2007] of [1950, 1960, 1974, 1993, 2007]; reference without warheads [1951, 1960, 1974, 1975, 1976, 1993, 2007]"
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Cold War,F1_verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Cold War,F1_tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Post-Cold War,F1_verdict,0.75,0.8,False,"added=['ISR', 'PAK'] dropped=[]"
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Post-Cold War,F1_tier_size,8.0,,,CHN FRN IND ISR PAK RUS UKG USA
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Cold War,F2_verdict,0.24089199755425894,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Cold War,F2_pair_height,1.4258883386952734,,,
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Cold War,F2_final_height,5.91920177163255,,,
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Interwar,selected_k,3.0,,,k=2:0.403 k=3:0.417 k=4:0.366 k=5:0.349 k=6:0.355 k=7:0.367 k=8:0.384
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,WWII,selected_k,2.0,,,k=2:0.423 k=3:0.387 k=4:0.39 k=5:0.354 k=6:0.363 k=7:0.33 k=8:0.327
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Cold War,selected_k,3.0,,,k=2:0.374 k=3:0.376 k=4:0.321 k=5:0.262 k=6:0.273 k=7:0.242 k=8:0.249
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Post-Cold War,selected_k,4.0,,,k=2:0.366 k=3:0.369 k=4:0.394 k=5:0.369 k=6:0.316 k=7:0.312 k=8:0.298
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Interwar,top_tier,12.0,,,BEL CHN CZE FRN GMY ITA JPN POL RUS SPN UKG USA
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Interwar,ward_top_tier,15.0,,,BRA CHN CZE FRN GMY ITA JPN MEX POL ROM RUS SPN UKG USA YUG
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Interwar,pairs_set_apart,0.0,,,mutual nearest neighbours: GMY-UKG ratio 0.08 own_branch=False; ITA-JPN ratio 0.11 own_branch=False; POL-SPN ratio 0.08 own_branch=False; ROM-YUG ratio 0.07 own_branch=False
+robustness_07_start_1928,10,country_year_from_1928,country-year,info,Interwar,pc1_leaders,3.16,,,USA:3.16 GMY:2.62 UKG:2.62 RUS:2.31 FRN:2.14 JPN:1.81 ITA:1.47 CHN:1.4 BEL:0.98 POL:0.69

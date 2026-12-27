@@ -1,0 +1,9 @@
+indicators,"tier overlap (half, warheads at 10%)","tier overlap (ever, warheads at 10%)","tier overlap (half, weights rise)","tier overlap (ever, weights rise)",PC1 cosine,PC2 cosine,PC3 cosine,first three axes together
+all ten,0.8571,1.0,0.8571,1.0,0.9957,0.9819,0.9908,0.9812
+no GDP p.c.,0.8571,1.0,1.0,0.875,0.9969,0.8913,0.9189,0.9573
+no urban pop.,0.8571,1.0,0.875,0.875,0.9962,0.9804,0.9926,0.9788
+no mil. personnel,0.8571,1.0,0.75,0.875,0.9957,0.9804,0.9901,0.9784
+no steel,1.0,0.875,0.875,0.875,0.9957,0.9825,0.9938,0.9819
+"no GDP p.c., urban",0.8571,1.0,0.875,0.875,0.9972,0.8562,0.8435,0.9603
+"no GDP p.c., urban, personnel",0.8571,1.0,0.75,0.875,0.9976,0.9845,0.7106,0.7229
+"no GDP p.c., urban, personnel, steel",0.8571,1.0,1.0,1.0,0.9975,0.9842,0.7615,0.7761

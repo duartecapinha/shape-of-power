@@ -1,0 +1,4 @@
+period,years,states,rows,min_rows,median_rows,max_rows,full_span_states,full_span_row_share
+WWII,7,50,311,1,7.0,7,38,0.8553054662379421
+Cold War,45,141,4987,1,42.0,45,50,0.45117304992981755
+Post-Cold War,23,157,3522,1,23.0,23,143,0.9338444065871664

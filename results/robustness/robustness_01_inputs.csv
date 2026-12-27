@@ -1,0 +1,557 @@
+notebook,experiment,variant,view,finding,period,metric,value,threshold,passed,note
+robustness_01_inputs,01,B_std_only,country-year,F1,Cold War,verdict,0.4,0.8,False,"added=[] dropped=['CHN', 'FRN', 'UKG']"
+robustness_01_inputs,01,B_std_only,country-year,F1,Cold War,tier_size,2.0,,,RUS USA
+robustness_01_inputs,01,B_std_only,country-year,F1,Post-Cold War,verdict,0.0,0.8,False,"added=[] dropped=['CHN', 'FRN', 'IND', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,01,B_std_only,country-year,F1,Post-Cold War,tier_size,0.0,,,
+robustness_01_inputs,01,B_std_only,country-year,F2,Cold War,verdict,1.0,0.5,False,"mnn=True in_top=True evaluable=True top=['RUS', 'USA']"
+robustness_01_inputs,01,B_std_only,country-year,F2,Cold War,pair_height,4.635772901605624,,,
+robustness_01_inputs,01,B_std_only,country-year,F2,Cold War,final_height,4.635772901605624,,,
+robustness_01_inputs,01,B_std_only,country-period,F3,all,verdict,0.15384615384615385,0.8,False,"non_nuclear=[] added=[] dropped=[('CHN', 'Cold War'), ('FRN', 'Cold War'), ('FRN', 'Post-Cold War'), ('IND', 'Post-Cold War'), ('ISR', 'Post-Cold War'), ('PAK', 'Post-Cold War'), ('RUS', 'Cold War'), ('RUS', 'Post-Cold War'), ('UKG', 'Cold War'), ('UKG', 'Post-Cold War'), ('USA', 'Cold War')]"
+robustness_01_inputs,01,B_std_only,country-period,F3,all,tier_size,2.0,,,
+robustness_01_inputs,01,B_std_only,country-year,info,WWII,ari_vs_reference,0.0025946557237317715,,,
+robustness_01_inputs,01,B_std_only,country-year,info,WWII,silhouette_at_ref_k,0.8467026849580183,,,
+robustness_01_inputs,01,B_std_only,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Cold War,ari_vs_reference,0.07631231458779546,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Cold War,silhouette_at_ref_k,0.8688346337061027,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Cold War,reselected_k,2.0,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Cold War,nuclear_distance_share,0.4498336159967953,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Cold War,distance_share_Demographic,0.0329840975055979,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Cold War,distance_share_Economic,0.015746985917325387,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Cold War,distance_share_Industrial-energetic,0.20181535023451813,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Cold War,distance_share_Military,0.7494535663425586,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Post-Cold War,ari_vs_reference,0.13721599237467524,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Post-Cold War,silhouette_at_ref_k,0.641207636731989,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Post-Cold War,reselected_k,2.0,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Post-Cold War,nuclear_distance_share,1.2901953345508594e-06,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Post-Cold War,distance_share_Demographic,0.20519068546991823,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Post-Cold War,distance_share_Economic,0.3035852600783505,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.4815008954126541,,,
+robustness_01_inputs,01,B_std_only,country-year,info,Post-Cold War,distance_share_Military,0.009723159039077195,,,
+robustness_01_inputs,01,B_std_only,country-period,info,all,ari_vs_reference,0.09443629468847385,,,
+robustness_01_inputs,01,B_std_only,country-period,info,all,silhouette_at_ref_k,0.6964161689702394,,,
+robustness_01_inputs,01,B_std_only,country-period,info,all,reselected_k,2.0,,,"silhouette k=2 0.8988, k=4 0.6964"
+robustness_01_inputs,01,B_std_only,country-year,info,all,rows_modelled,8869.0,,,
+robustness_01_inputs,01,C_log_only,country-year,F1,Cold War,verdict,0.11627906976744186,0.8,False,"added=['ALG', 'ARG', 'AUL', 'AUS', 'BEL', 'BRA', 'BUL', 'CAN', 'CHL', 'COL', 'CZE', 'DEN', 'EGY', 'FIN', 'GMY', 'GRC', 'HUN', 'IND', 'ISR', 'ITA', 'JPN', 'MEX', 'NIG', 'NOR', 'NTH', 'POL', 'POR', 'PRK', 'ROK', 'ROM', 'SAF', 'SPN', 'SWD', 'SWZ', 'THI', 'TUR', 'VEN', 'YUG'] dropped=[]"
+robustness_01_inputs,01,C_log_only,country-year,F1,Cold War,tier_size,43.0,,,ALG ARG AUL AUS BEL BRA BUL CAN CHL CHN COL CZE DEN EGY FIN FRN GMY GRC HUN IND ISR ITA JPN MEX NIG NOR NTH POL POR PRK ROK ROM RUS SAF SPN SWD SWZ THI TUR UKG USA VEN YUG
+robustness_01_inputs,01,C_log_only,country-year,F1,Post-Cold War,verdict,0.15384615384615385,0.8,False,"added=['ARG', 'AUL', 'AUS', 'BEL', 'BRA', 'CAN', 'CZR', 'EGY', 'FIN', 'GMY', 'GRC', 'INS', 'IRN', 'ISR', 'ITA', 'JPN', 'MAL', 'MEX', 'NTH', 'PAK', 'PHI', 'POL', 'ROK', 'ROM', 'SAF', 'SAU', 'SIN', 'SPN', 'SWD', 'THI', 'TUR', 'UKR', 'VEN'] dropped=[]"
+robustness_01_inputs,01,C_log_only,country-year,F1,Post-Cold War,tier_size,39.0,,,ARG AUL AUS BEL BRA CAN CHN CZR EGY FIN FRN GMY GRC IND INS IRN ISR ITA JPN MAL MEX NTH PAK PHI POL ROK ROM RUS SAF SAU SIN SPN SWD THI TUR UKG UKR USA VEN
+robustness_01_inputs,01,C_log_only,country-year,F2,Cold War,verdict,0.08939654324253377,0.5,True,"mnn=True in_top=True evaluable=True top=['ALG', 'ARG', 'AUL', 'AUS', 'BEL', 'BNG', 'BRA', 'BUL', 'CAN', 'CHL', 'CHN', 'COL', 'CUB', 'CZE', 'DEN', 'DRV', 'EGY', 'FIN', 'FRN', 'GMY', 'GRC', 'HUN', 'IND', 'INS', 'IRN', 'IRQ', 'ISR', 'ITA', 'JPN', 'LIB', 'MAL', 'MEX', 'NIG', 'NOR', 'NTH', 'PAK', 'PER', 'PHI', 'POL', 'POR', 'PRK', 'ROK', 'ROM', 'RUS', 'SAF', 'SAU', 'SIN', 'SPN', 'SWD', 'SWZ', 'THI', 'TUR', 'UKG', 'USA', 'VEN', 'YUG']"
+robustness_01_inputs,01,C_log_only,country-year,F2,Cold War,pair_height,2.725647057525858,,,
+robustness_01_inputs,01,C_log_only,country-year,F2,Cold War,final_height,30.489401028976573,,,
+robustness_01_inputs,01,C_log_only,country-period,F3,all,verdict,0.17567567567567569,0.8,False,"non_nuclear=[('ALG', 'Post-Cold War'), ('ARG', 'Post-Cold War'), ('AUL', 'Cold War'), ('AUL', 'Post-Cold War'), ('AUS', 'Post-Cold War'), ('BEL', 'Cold War'), ('BEL', 'Post-Cold War'), ('BRA', 'Cold War'), ('BRA', 'Post-Cold War'), ('CAN', 'Cold War'), ('CAN', 'Post-Cold War'), ('CHL', 'Post-Cold War'), ('COL', 'Post-Cold War'), ('CZE', 'Cold War'), ('CZR', 'Post-Cold War'), ('DRV', 'Post-Cold War'), ('EGY', 'Post-Cold War'), ('FIN', 'Post-Cold War'), ('GMY', 'Cold War'), ('GMY', 'Post-Cold War'), ('GMY', 'WWII'), ('GRC', 'Post-Cold War'), ('HUN', 'Post-Cold War'), ('IND', 'Cold War'), ('INS', 'Post-Cold War'), ('IRN', 'Post-Cold War'), ('ITA', 'Cold War'), ('ITA', 'Post-Cold War'), ('JPN', 'Cold War'), ('JPN', 'Post-Cold War'), ('JPN', 'WWII'), ('KZK', 'Post-Cold War'), ('MAL', 'Post-Cold War'), ('MEX', 'Cold War'), ('MEX', 'Post-Cold War'), ('NOR', 'Post-Cold War'), ('NTH', 'Cold War'), ('NTH', 'Post-Cold War'), ('PHI', 'Post-Cold War'), ('POL', 'Cold War'), ('POL', 'Post-Cold War'), ('POR', 'Post-Cold War'), ('ROK', 'Cold War'), ('ROK', 'Post-Cold War'), ('ROM', 'Post-Cold War'), ('SAF', 'Post-Cold War'), ('SAU', 'Post-Cold War'), ('SIN', 'Post-Cold War'), ('SPN', 'Cold War'), ('SPN', 'Post-Cold War'), ('SWD', 'Cold War'), ('SWD', 'Post-Cold War'), ('SWZ', 'Post-Cold War'), ('THI', 'Post-Cold War'), ('TUR', 'Post-Cold War'), ('UAE', 'Post-Cold War'), ('UKG', 'WWII'), ('UKR', 'Post-Cold War'), ('VEN', 'Post-Cold War')] added=[('ALG', 'Post-Cold War'), ('ARG', 'Post-Cold War'), ('AUL', 'Cold War'), ('AUL', 'Post-Cold War'), ('AUS', 'Post-Cold War'), ('BEL', 'Cold War'), ('BEL', 'Post-Cold War'), ('BRA', 'Cold War'), ('BRA', 'Post-Cold War'), ('CAN', 'Cold War'), ('CAN', 'Post-Cold War'), ('CHL', 'Post-Cold War'), ('COL', 'Post-Cold War'), ('CZE', 'Cold War'), ('CZR', 'Post-Cold War'), ('DRV', 'Post-Cold War'), ('EGY', 'Post-Cold War'), ('FIN', 'Post-Cold War'), ('GMY', 'Cold War'), ('GMY', 'Post-Cold War'), ('GMY', 'WWII'), ('GRC', 'Post-Cold War'), ('HUN', 'Post-Cold War'), ('IND', 'Cold War'), ('INS', 'Post-Cold War'), ('IRN', 'Post-Cold War'), ('ITA', 'Cold War'), ('ITA', 'Post-Cold War'), ('JPN', 'Cold War'), ('JPN', 'Post-Cold War'), ('JPN', 'WWII'), ('KZK', 'Post-Cold War'), ('MAL', 'Post-Cold War'), ('MEX', 'Cold War'), ('MEX', 'Post-Cold War'), ('NOR', 'Post-Cold War'), ('NTH', 'Cold War'), ('NTH', 'Post-Cold War'), ('PHI', 'Post-Cold War'), ('POL', 'Cold War'), ('POL', 'Post-Cold War'), ('POR', 'Post-Cold War'), ('ROK', 'Cold War'), ('ROK', 'Post-Cold War'), ('ROM', 'Post-Cold War'), ('SAF', 'Cold War'), ('SAF', 'Post-Cold War'), ('SAU', 'Post-Cold War'), ('SIN', 'Post-Cold War'), ('SPN', 'Cold War'), ('SPN', 'Post-Cold War'), ('SWD', 'Cold War'), ('SWD', 'Post-Cold War'), ('SWZ', 'Post-Cold War'), ('THI', 'Post-Cold War'), ('TUR', 'Post-Cold War'), ('UAE', 'Post-Cold War'), ('UKG', 'WWII'), ('UKR', 'Post-Cold War'), ('USA', 'WWII'), ('VEN', 'Post-Cold War')] dropped=[]"
+robustness_01_inputs,01,C_log_only,country-period,F3,all,tier_size,74.0,,,
+robustness_01_inputs,01,C_log_only,country-year,info,WWII,ari_vs_reference,0.815788649470588,,,
+robustness_01_inputs,01,C_log_only,country-year,info,WWII,silhouette_at_ref_k,0.4729844633243014,,,
+robustness_01_inputs,01,C_log_only,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Cold War,ari_vs_reference,0.35876972602859697,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Cold War,silhouette_at_ref_k,0.34141468839373224,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Cold War,reselected_k,2.0,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Cold War,nuclear_distance_share,0.011393074995126165,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Cold War,distance_share_Demographic,0.1160294385343942,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Cold War,distance_share_Economic,0.21335066279515968,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Cold War,distance_share_Industrial-energetic,0.49875406278013146,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Cold War,distance_share_Military,0.17186583589031465,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Post-Cold War,ari_vs_reference,0.38315242367168917,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Post-Cold War,silhouette_at_ref_k,0.3118976534132164,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Post-Cold War,reselected_k,3.0,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Post-Cold War,nuclear_distance_share,0.02457663081967383,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Post-Cold War,distance_share_Demographic,0.11067550528390044,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Post-Cold War,distance_share_Economic,0.26146264319628243,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.437605471916437,,,
+robustness_01_inputs,01,C_log_only,country-year,info,Post-Cold War,distance_share_Military,0.19025637960338007,,,
+robustness_01_inputs,01,C_log_only,country-period,info,all,ari_vs_reference,0.4288948268555681,,,
+robustness_01_inputs,01,C_log_only,country-period,info,all,silhouette_at_ref_k,0.32058189201738807,,,
+robustness_01_inputs,01,C_log_only,country-period,info,all,reselected_k,2.0,,,"silhouette k=2 0.4120, k=4 0.3206"
+robustness_01_inputs,01,C_log_only,country-year,info,all,rows_modelled,8869.0,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,F1,Post-Cold War,verdict,0.75,0.8,False,"added=['ISR', 'PAK'] dropped=[]"
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,F1,Post-Cold War,tier_size,8.0,,,CHN FRN IND ISR PAK RUS UKG USA
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,F2,Cold War,verdict,0.17464324184910907,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,F2,Cold War,pair_height,0.9814773292818261,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,F2,Cold War,final_height,5.619898708303971,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-period,F3,all,verdict,1.0,0.8,True,non_nuclear=[] added=[] dropped=[]
+robustness_01_inputs,01,E_robust_ex_nuclear,country-period,F3,all,tier_size,13.0,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,WWII,ari_vs_reference,0.35109444515298166,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,WWII,silhouette_at_ref_k,0.4973323635155155,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Cold War,ari_vs_reference,0.6706282744613573,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Cold War,silhouette_at_ref_k,0.37940955031917983,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Cold War,nuclear_distance_share,0.568055031442349,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Cold War,distance_share_Demographic,0.14206857180353305,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Cold War,distance_share_Economic,0.08261399764494445,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Cold War,distance_share_Industrial-energetic,0.09552540112651242,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Cold War,distance_share_Military,0.67979202942501,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Post-Cold War,ari_vs_reference,0.8523388916885027,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Post-Cold War,silhouette_at_ref_k,0.39779818356509616,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Post-Cold War,reselected_k,5.0,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Post-Cold War,nuclear_distance_share,0.5931660043015723,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Post-Cold War,distance_share_Demographic,0.16052299246331336,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Post-Cold War,distance_share_Economic,0.08064505342342415,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.06361977516407799,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,Post-Cold War,distance_share_Military,0.6952121789491844,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-period,info,all,ari_vs_reference,0.8303438128815943,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-period,info,all,silhouette_at_ref_k,0.3594813328611225,,,
+robustness_01_inputs,01,E_robust_ex_nuclear,country-period,info,all,reselected_k,4.0,,,"silhouette k=2 0.3408, k=4 0.3595"
+robustness_01_inputs,01,E_robust_ex_nuclear,country-year,info,all,rows_modelled,8869.0,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,F1,Cold War,verdict,0.8333333333333334,0.8,True,added=['ISR'] dropped=[]
+robustness_01_inputs,01,two_part_nuclear,country-year,F1,Cold War,tier_size,6.0,,,CHN FRN ISR RUS UKG USA
+robustness_01_inputs,01,two_part_nuclear,country-year,F1,Post-Cold War,verdict,0.75,0.8,False,"added=['ISR', 'PAK'] dropped=[]"
+robustness_01_inputs,01,two_part_nuclear,country-year,F1,Post-Cold War,tier_size,8.0,,,CHN FRN IND ISR PAK RUS UKG USA
+robustness_01_inputs,01,two_part_nuclear,country-year,F2,Cold War,verdict,0.18989930035837085,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'ISR', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,01,two_part_nuclear,country-year,F2,Cold War,pair_height,1.443465740835389,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,F2,Cold War,final_height,7.601216740195117,,,
+robustness_01_inputs,01,two_part_nuclear,country-period,F3,all,verdict,1.0,0.8,True,non_nuclear=[] added=[] dropped=[]
+robustness_01_inputs,01,two_part_nuclear,country-period,F3,all,tier_size,13.0,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,WWII,ari_vs_reference,1.0,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,WWII,silhouette_at_ref_k,0.4242736926523729,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Cold War,ari_vs_reference,0.9827361938955329,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Cold War,silhouette_at_ref_k,0.37966577498927156,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Cold War,nuclear_distance_share,0.6701034896857969,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Cold War,distance_share_Demographic,0.07009088601745282,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Cold War,distance_share_Economic,0.08767788100936441,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Cold War,distance_share_Industrial-energetic,0.087623923349362,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Cold War,distance_share_Military,0.7546073096238207,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Post-Cold War,ari_vs_reference,0.9712441583357476,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Post-Cold War,silhouette_at_ref_k,0.40408451902436127,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Post-Cold War,reselected_k,4.0,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Post-Cold War,nuclear_distance_share,0.6874371860617589,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Post-Cold War,distance_share_Demographic,0.08882429037151202,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Post-Cold War,distance_share_Economic,0.08085202951225634,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.06279776883145002,,,
+robustness_01_inputs,01,two_part_nuclear,country-year,info,Post-Cold War,distance_share_Military,0.7675259112847815,,,
+robustness_01_inputs,01,two_part_nuclear,country-period,info,all,ari_vs_reference,1.0,,,
+robustness_01_inputs,01,two_part_nuclear,country-period,info,all,silhouette_at_ref_k,0.34829679728763757,,,
+robustness_01_inputs,01,two_part_nuclear,country-period,info,all,reselected_k,3.0,,,"silhouette k=2 0.3461, k=4 0.3483"
+robustness_01_inputs,01,two_part_nuclear,country-year,info,all,rows_modelled,8869.0,,,
+robustness_01_inputs,01,offset_0.1,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,01,offset_0.1,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,01,offset_0.1,country-year,F1,Post-Cold War,verdict,0.75,0.8,False,"added=['ISR', 'PAK'] dropped=[]"
+robustness_01_inputs,01,offset_0.1,country-year,F1,Post-Cold War,tier_size,8.0,,,CHN FRN IND ISR PAK RUS UKG USA
+robustness_01_inputs,01,offset_0.1,country-year,F2,Cold War,verdict,0.31257292130967296,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,01,offset_0.1,country-year,F2,Cold War,pair_height,1.4228398324318106,,,
+robustness_01_inputs,01,offset_0.1,country-year,F2,Cold War,final_height,4.552025256922916,,,
+robustness_01_inputs,01,offset_0.1,country-period,F3,all,verdict,1.0,0.8,True,non_nuclear=[] added=[] dropped=[]
+robustness_01_inputs,01,offset_0.1,country-period,F3,all,tier_size,13.0,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,WWII,ari_vs_reference,0.9240701344422423,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,WWII,silhouette_at_ref_k,0.4339182737007596,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Cold War,ari_vs_reference,0.9672571283671711,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Cold War,silhouette_at_ref_k,0.37866203691479805,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Cold War,nuclear_distance_share,0.49182024007182107,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Cold War,distance_share_Demographic,0.10621287118820422,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Cold War,distance_share_Economic,0.1493881431976238,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Cold War,distance_share_Industrial-energetic,0.11374299970035821,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Cold War,distance_share_Military,0.6306559859138137,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Post-Cold War,ari_vs_reference,0.9362346635241969,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Post-Cold War,silhouette_at_ref_k,0.39392704661704225,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Post-Cold War,reselected_k,4.0,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Post-Cold War,nuclear_distance_share,0.5189423064574885,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Post-Cold War,distance_share_Demographic,0.13850522151142466,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Post-Cold War,distance_share_Economic,0.1277006172885904,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.08725208665478427,,,
+robustness_01_inputs,01,offset_0.1,country-year,info,Post-Cold War,distance_share_Military,0.6465420745452007,,,
+robustness_01_inputs,01,offset_0.1,country-period,info,all,ari_vs_reference,0.9680985412699422,,,
+robustness_01_inputs,01,offset_0.1,country-period,info,all,silhouette_at_ref_k,0.34256797247511334,,,
+robustness_01_inputs,01,offset_0.1,country-period,info,all,reselected_k,3.0,,,"silhouette k=2 0.3516, k=4 0.3426"
+robustness_01_inputs,01,offset_0.1,country-year,info,all,rows_modelled,8869.0,,,
+robustness_01_inputs,01,offset_0.01,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,01,offset_0.01,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,01,offset_0.01,country-year,F1,Post-Cold War,verdict,0.75,0.8,False,"added=['ISR', 'PAK'] dropped=[]"
+robustness_01_inputs,01,offset_0.01,country-year,F1,Post-Cold War,tier_size,8.0,,,CHN FRN IND ISR PAK RUS UKG USA
+robustness_01_inputs,01,offset_0.01,country-year,F2,Cold War,verdict,0.37079023284495627,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,01,offset_0.01,country-year,F2,Cold War,pair_height,1.4208049732704926,,,
+robustness_01_inputs,01,offset_0.01,country-year,F2,Cold War,final_height,3.8318295559435454,,,
+robustness_01_inputs,01,offset_0.01,country-period,F3,all,verdict,1.0,0.8,True,non_nuclear=[] added=[] dropped=[]
+robustness_01_inputs,01,offset_0.01,country-period,F3,all,tier_size,13.0,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,WWII,ari_vs_reference,0.8872229220959617,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,WWII,silhouette_at_ref_k,0.44097004089984115,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Cold War,ari_vs_reference,0.9306231459585014,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Cold War,silhouette_at_ref_k,0.38044086056205023,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Cold War,nuclear_distance_share,0.4911414705417188,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Cold War,distance_share_Demographic,0.10696458590364288,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Cold War,distance_share_Economic,0.14671825835208047,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Cold War,distance_share_Industrial-energetic,0.1247518528119618,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Cold War,distance_share_Military,0.6215653029323149,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Post-Cold War,ari_vs_reference,0.8966554549629205,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Post-Cold War,silhouette_at_ref_k,0.39370718336247085,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Post-Cold War,reselected_k,4.0,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Post-Cold War,nuclear_distance_share,0.5360832123275773,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Post-Cold War,distance_share_Demographic,0.13431822293257328,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Post-Cold War,distance_share_Economic,0.12496650432165038,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.08050531597660673,,,
+robustness_01_inputs,01,offset_0.01,country-year,info,Post-Cold War,distance_share_Military,0.6602099567691696,,,
+robustness_01_inputs,01,offset_0.01,country-period,info,all,ari_vs_reference,0.9061786272974106,,,
+robustness_01_inputs,01,offset_0.01,country-period,info,all,silhouette_at_ref_k,0.34076073726571265,,,
+robustness_01_inputs,01,offset_0.01,country-period,info,all,reselected_k,3.0,,,"silhouette k=2 0.3487, k=4 0.3408"
+robustness_01_inputs,01,offset_0.01,country-year,info,all,rows_modelled,8869.0,,,
+robustness_01_inputs,01,asinh,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,01,asinh,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,01,asinh,country-year,F1,Post-Cold War,verdict,0.75,0.8,False,"added=['ISR', 'PAK'] dropped=[]"
+robustness_01_inputs,01,asinh,country-year,F1,Post-Cold War,tier_size,8.0,,,CHN FRN IND ISR PAK RUS UKG USA
+robustness_01_inputs,01,asinh,country-year,F2,Cold War,verdict,0.26690416596362554,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,01,asinh,country-year,F2,Cold War,pair_height,1.4183334284828837,,,
+robustness_01_inputs,01,asinh,country-year,F2,Cold War,final_height,5.314017573918941,,,
+robustness_01_inputs,01,asinh,country-period,F3,all,verdict,1.0,0.8,True,non_nuclear=[] added=[] dropped=[]
+robustness_01_inputs,01,asinh,country-period,F3,all,tier_size,13.0,,,
+robustness_01_inputs,01,asinh,country-year,info,WWII,ari_vs_reference,0.8157624017822689,,,
+robustness_01_inputs,01,asinh,country-year,info,WWII,silhouette_at_ref_k,0.4268581956410212,,,
+robustness_01_inputs,01,asinh,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,01,asinh,country-year,info,Cold War,ari_vs_reference,0.9837514026811067,,,
+robustness_01_inputs,01,asinh,country-year,info,Cold War,silhouette_at_ref_k,0.3731533293193051,,,
+robustness_01_inputs,01,asinh,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,01,asinh,country-year,info,Cold War,nuclear_distance_share,0.4692816959374027,,,
+robustness_01_inputs,01,asinh,country-year,info,Cold War,distance_share_Demographic,0.12296543839134953,,,
+robustness_01_inputs,01,asinh,country-year,info,Cold War,distance_share_Economic,0.1337489472629636,,,
+robustness_01_inputs,01,asinh,country-year,info,Cold War,distance_share_Industrial-energetic,0.13582814379779348,,,
+robustness_01_inputs,01,asinh,country-year,info,Cold War,distance_share_Military,0.6074574705478933,,,
+robustness_01_inputs,01,asinh,country-year,info,Post-Cold War,ari_vs_reference,0.9645333113048745,,,
+robustness_01_inputs,01,asinh,country-year,info,Post-Cold War,silhouette_at_ref_k,0.3959771633093147,,,
+robustness_01_inputs,01,asinh,country-year,info,Post-Cold War,reselected_k,4.0,,,
+robustness_01_inputs,01,asinh,country-year,info,Post-Cold War,nuclear_distance_share,0.506063104464488,,,
+robustness_01_inputs,01,asinh,country-year,info,Post-Cold War,distance_share_Demographic,0.14015900809034626,,,
+robustness_01_inputs,01,asinh,country-year,info,Post-Cold War,distance_share_Economic,0.1328711282480441,,,
+robustness_01_inputs,01,asinh,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.0946189668164612,,,
+robustness_01_inputs,01,asinh,country-year,info,Post-Cold War,distance_share_Military,0.6323508968451483,,,
+robustness_01_inputs,01,asinh,country-period,info,all,ari_vs_reference,1.0,,,
+robustness_01_inputs,01,asinh,country-period,info,all,silhouette_at_ref_k,0.34579968053429644,,,
+robustness_01_inputs,01,asinh,country-period,info,all,reselected_k,2.0,,,"silhouette k=2 0.3509, k=4 0.3458"
+robustness_01_inputs,01,asinh,country-year,info,all,rows_modelled,8869.0,,,
+robustness_01_inputs,08,cap_3,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,08,cap_3,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,08,cap_3,country-year,F1,Post-Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,08,cap_3,country-year,F1,Post-Cold War,tier_size,6.0,,,CHN FRN IND RUS UKG USA
+robustness_01_inputs,08,cap_3,country-year,F2,Cold War,verdict,0.25341990319952534,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,08,cap_3,country-year,F2,Cold War,pair_height,1.4341643611049515,,,
+robustness_01_inputs,08,cap_3,country-year,F2,Cold War,final_height,5.659241215855841,,,
+robustness_01_inputs,08,cap_3,country-period,F3,all,verdict,0.9230769230769231,0.8,True,"non_nuclear=[] added=[] dropped=[('ISR', 'Post-Cold War')]"
+robustness_01_inputs,08,cap_3,country-period,F3,all,tier_size,12.0,,,
+robustness_01_inputs,08,cap_3,country-year,info,WWII,ari_vs_reference,0.7559748518683832,,,
+robustness_01_inputs,08,cap_3,country-year,info,WWII,silhouette_at_ref_k,0.41149366235919593,,,
+robustness_01_inputs,08,cap_3,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,08,cap_3,country-year,info,Cold War,ari_vs_reference,0.9839936090645801,,,
+robustness_01_inputs,08,cap_3,country-year,info,Cold War,silhouette_at_ref_k,0.37501253167852217,,,
+robustness_01_inputs,08,cap_3,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,08,cap_3,country-year,info,Cold War,nuclear_distance_share,0.44735032633806443,,,
+robustness_01_inputs,08,cap_3,country-year,info,Cold War,distance_share_Demographic,0.12729400477855263,,,
+robustness_01_inputs,08,cap_3,country-year,info,Cold War,distance_share_Economic,0.1347970051354814,,,
+robustness_01_inputs,08,cap_3,country-year,info,Cold War,distance_share_Industrial-energetic,0.14357598209067607,,,
+robustness_01_inputs,08,cap_3,country-year,info,Cold War,distance_share_Military,0.5943330079952899,,,
+robustness_01_inputs,08,cap_3,country-year,info,Post-Cold War,ari_vs_reference,0.9895407628309952,,,
+robustness_01_inputs,08,cap_3,country-year,info,Post-Cold War,silhouette_at_ref_k,0.39445620947199617,,,
+robustness_01_inputs,08,cap_3,country-year,info,Post-Cold War,reselected_k,4.0,,,
+robustness_01_inputs,08,cap_3,country-year,info,Post-Cold War,nuclear_distance_share,0.4556048606286644,,,
+robustness_01_inputs,08,cap_3,country-year,info,Post-Cold War,distance_share_Demographic,0.16606001552617297,,,
+robustness_01_inputs,08,cap_3,country-year,info,Post-Cold War,distance_share_Economic,0.13416082103510724,,,
+robustness_01_inputs,08,cap_3,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.11133943825590008,,,
+robustness_01_inputs,08,cap_3,country-year,info,Post-Cold War,distance_share_Military,0.5884397251828197,,,
+robustness_01_inputs,08,cap_3,country-period,info,all,ari_vs_reference,0.968589990097064,,,
+robustness_01_inputs,08,cap_3,country-period,info,all,silhouette_at_ref_k,0.34385871388803374,,,
+robustness_01_inputs,08,cap_3,country-period,info,all,reselected_k,3.0,,,"silhouette k=2 0.3575, k=4 0.3439"
+robustness_01_inputs,08,cap_3,country-year,info,all,rows_modelled,8585.0,,,
+robustness_01_inputs,08,cap_5,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,08,cap_5,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,08,cap_5,country-year,F1,Post-Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,08,cap_5,country-year,F1,Post-Cold War,tier_size,6.0,,,CHN FRN IND RUS UKG USA
+robustness_01_inputs,08,cap_5,country-year,F2,Cold War,verdict,0.2526944864129862,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,08,cap_5,country-year,F2,Cold War,pair_height,1.433325548902199,,,
+robustness_01_inputs,08,cap_5,country-year,F2,Cold War,final_height,5.672167878485769,,,
+robustness_01_inputs,08,cap_5,country-period,F3,all,verdict,0.9230769230769231,0.8,True,"non_nuclear=[] added=[] dropped=[('ISR', 'Post-Cold War')]"
+robustness_01_inputs,08,cap_5,country-period,F3,all,tier_size,12.0,,,
+robustness_01_inputs,08,cap_5,country-year,info,WWII,ari_vs_reference,0.7574143703687923,,,
+robustness_01_inputs,08,cap_5,country-year,info,WWII,silhouette_at_ref_k,0.40938890718758025,,,
+robustness_01_inputs,08,cap_5,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,08,cap_5,country-year,info,Cold War,ari_vs_reference,0.991998504289368,,,
+robustness_01_inputs,08,cap_5,country-year,info,Cold War,silhouette_at_ref_k,0.37437649992340255,,,
+robustness_01_inputs,08,cap_5,country-year,info,Cold War,reselected_k,2.0,,,
+robustness_01_inputs,08,cap_5,country-year,info,Cold War,nuclear_distance_share,0.44926397962226006,,,
+robustness_01_inputs,08,cap_5,country-year,info,Cold War,distance_share_Demographic,0.12670274330025733,,,
+robustness_01_inputs,08,cap_5,country-year,info,Cold War,distance_share_Economic,0.1345396695474457,,,
+robustness_01_inputs,08,cap_5,country-year,info,Cold War,distance_share_Industrial-energetic,0.14323202377446928,,,
+robustness_01_inputs,08,cap_5,country-year,info,Cold War,distance_share_Military,0.5955255633778277,,,
+robustness_01_inputs,08,cap_5,country-year,info,Post-Cold War,ari_vs_reference,0.9896065070861276,,,
+robustness_01_inputs,08,cap_5,country-year,info,Post-Cold War,silhouette_at_ref_k,0.39435750819822996,,,
+robustness_01_inputs,08,cap_5,country-year,info,Post-Cold War,reselected_k,4.0,,,
+robustness_01_inputs,08,cap_5,country-year,info,Post-Cold War,nuclear_distance_share,0.4559015921608864,,,
+robustness_01_inputs,08,cap_5,country-year,info,Post-Cold War,distance_share_Demographic,0.16583197970171482,,,
+robustness_01_inputs,08,cap_5,country-year,info,Post-Cold War,distance_share_Economic,0.1341088458165261,,,
+robustness_01_inputs,08,cap_5,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.111593249239781,,,
+robustness_01_inputs,08,cap_5,country-year,info,Post-Cold War,distance_share_Military,0.588465925241978,,,
+robustness_01_inputs,08,cap_5,country-period,info,all,ari_vs_reference,0.9687915025643832,,,
+robustness_01_inputs,08,cap_5,country-period,info,all,silhouette_at_ref_k,0.3421140969509853,,,
+robustness_01_inputs,08,cap_5,country-period,info,all,reselected_k,2.0,,,"silhouette k=2 0.3554, k=4 0.3421"
+robustness_01_inputs,08,cap_5,country-year,info,all,rows_modelled,8635.0,,,
+robustness_01_inputs,08,complete_cases,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,08,complete_cases,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,08,complete_cases,country-year,F1,Post-Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,08,complete_cases,country-year,F1,Post-Cold War,tier_size,6.0,,,CHN FRN IND RUS UKG USA
+robustness_01_inputs,08,complete_cases,country-year,F2,Cold War,verdict,0.2556286170798087,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,08,complete_cases,country-year,F2,Cold War,pair_height,1.4362879644212523,,,
+robustness_01_inputs,08,complete_cases,country-year,F2,Cold War,final_height,5.618650919559741,,,
+robustness_01_inputs,08,complete_cases,country-period,F3,all,verdict,0.9230769230769231,0.8,True,"non_nuclear=[] added=[] dropped=[('ISR', 'Post-Cold War')]"
+robustness_01_inputs,08,complete_cases,country-period,F3,all,tier_size,12.0,,,
+robustness_01_inputs,08,complete_cases,country-year,info,WWII,ari_vs_reference,0.7704297844909913,,,
+robustness_01_inputs,08,complete_cases,country-year,info,WWII,silhouette_at_ref_k,0.4328202367648792,,,
+robustness_01_inputs,08,complete_cases,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Cold War,ari_vs_reference,0.952008349687389,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Cold War,silhouette_at_ref_k,0.3762966886120072,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Cold War,nuclear_distance_share,0.44528193964696217,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Cold War,distance_share_Demographic,0.12771158772562968,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Cold War,distance_share_Economic,0.1354983645746501,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Cold War,distance_share_Industrial-energetic,0.1438714071305684,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Cold War,distance_share_Military,0.5929186405691518,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Post-Cold War,ari_vs_reference,0.9873705766550026,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Post-Cold War,silhouette_at_ref_k,0.3942152365076141,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Post-Cold War,reselected_k,4.0,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Post-Cold War,nuclear_distance_share,0.4526685912083864,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Post-Cold War,distance_share_Demographic,0.1672751804719653,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Post-Cold War,distance_share_Economic,0.13517753733819254,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.11150435343888919,,,
+robustness_01_inputs,08,complete_cases,country-year,info,Post-Cold War,distance_share_Military,0.586042928750953,,,
+robustness_01_inputs,08,complete_cases,country-period,info,all,ari_vs_reference,0.9681941760771432,,,
+robustness_01_inputs,08,complete_cases,country-period,info,all,silhouette_at_ref_k,0.349170712622186,,,
+robustness_01_inputs,08,complete_cases,country-period,info,all,reselected_k,2.0,,,"silhouette k=2 0.3650, k=4 0.3492"
+robustness_01_inputs,08,complete_cases,country-year,info,all,rows_modelled,8470.0,,,
+robustness_01_inputs,08,strict_countries,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,08,strict_countries,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,08,strict_countries,country-year,F1,Post-Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,08,strict_countries,country-year,F1,Post-Cold War,tier_size,6.0,,,CHN FRN IND RUS UKG USA
+robustness_01_inputs,08,strict_countries,country-year,F2,Cold War,verdict,0.25001296235675086,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,08,strict_countries,country-year,F2,Cold War,pair_height,1.4117955251866463,,,
+robustness_01_inputs,08,strict_countries,country-year,F2,Cold War,final_height,5.646889312771367,,,
+robustness_01_inputs,08,strict_countries,country-period,F3,all,verdict,1.0,0.8,True,non_nuclear=[] added=[] dropped=[]
+robustness_01_inputs,08,strict_countries,country-period,F3,all,tier_size,13.0,,,
+robustness_01_inputs,08,strict_countries,country-year,info,WWII,ari_vs_reference,1.0,,,
+robustness_01_inputs,08,strict_countries,country-year,info,WWII,silhouette_at_ref_k,0.4259635821895075,,,
+robustness_01_inputs,08,strict_countries,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Cold War,ari_vs_reference,1.0,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Cold War,silhouette_at_ref_k,0.37560211341621363,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Cold War,nuclear_distance_share,0.4527349890581204,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Cold War,distance_share_Demographic,0.125908717327383,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Cold War,distance_share_Economic,0.1353594813550746,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Cold War,distance_share_Industrial-energetic,0.14171684509269855,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Cold War,distance_share_Military,0.5970149562248439,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Post-Cold War,ari_vs_reference,0.9849040077909047,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Post-Cold War,silhouette_at_ref_k,0.40362079885317015,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Post-Cold War,reselected_k,4.0,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Post-Cold War,nuclear_distance_share,0.4618335029334966,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Post-Cold War,distance_share_Demographic,0.16093137466967206,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Post-Cold War,distance_share_Economic,0.13075059714903314,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.11532642669087156,,,
+robustness_01_inputs,08,strict_countries,country-year,info,Post-Cold War,distance_share_Military,0.5929916014904233,,,
+robustness_01_inputs,08,strict_countries,country-period,info,all,ari_vs_reference,1.0,,,
+robustness_01_inputs,08,strict_countries,country-period,info,all,silhouette_at_ref_k,0.34388593739384776,,,
+robustness_01_inputs,08,strict_countries,country-period,info,all,reselected_k,2.0,,,"silhouette k=2 0.3580, k=4 0.3439"
+robustness_01_inputs,08,strict_countries,country-year,info,all,rows_modelled,8477.0,,,
+robustness_01_inputs,08,loose_countries,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,08,loose_countries,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,08,loose_countries,country-year,F1,Post-Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,08,loose_countries,country-year,F1,Post-Cold War,tier_size,6.0,,,CHN FRN IND RUS UKG USA
+robustness_01_inputs,08,loose_countries,country-year,F2,Cold War,verdict,0.24755887917835473,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,08,loose_countries,country-year,F2,Cold War,pair_height,1.4270757666319318,,,
+robustness_01_inputs,08,loose_countries,country-year,F2,Cold War,final_height,5.7645913221468,,,
+robustness_01_inputs,08,loose_countries,country-period,F3,all,verdict,1.0,0.8,True,non_nuclear=[] added=[] dropped=[]
+robustness_01_inputs,08,loose_countries,country-period,F3,all,tier_size,13.0,,,
+robustness_01_inputs,08,loose_countries,country-year,info,WWII,ari_vs_reference,1.0,,,
+robustness_01_inputs,08,loose_countries,country-year,info,WWII,silhouette_at_ref_k,0.42578330893718347,,,
+robustness_01_inputs,08,loose_countries,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Cold War,ari_vs_reference,1.0,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Cold War,silhouette_at_ref_k,0.37566035993263874,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Cold War,nuclear_distance_share,0.45714451804260364,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Cold War,distance_share_Demographic,0.1253355168720232,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Cold War,distance_share_Economic,0.13371304112553378,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Cold War,distance_share_Industrial-energetic,0.1395102030915269,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Cold War,distance_share_Military,0.601441238910916,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Post-Cold War,ari_vs_reference,1.0,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Post-Cold War,silhouette_at_ref_k,0.39440810744376115,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Post-Cold War,reselected_k,4.0,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Post-Cold War,nuclear_distance_share,0.46439930967955295,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Post-Cold War,distance_share_Demographic,0.1633074381800932,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Post-Cold War,distance_share_Economic,0.13093663907228,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.1095626462679921,,,
+robustness_01_inputs,08,loose_countries,country-year,info,Post-Cold War,distance_share_Military,0.5961932764796347,,,
+robustness_01_inputs,08,loose_countries,country-period,info,all,ari_vs_reference,1.0,,,
+robustness_01_inputs,08,loose_countries,country-period,info,all,silhouette_at_ref_k,0.342662908487123,,,
+robustness_01_inputs,08,loose_countries,country-period,info,all,reselected_k,2.0,,,"silhouette k=2 0.3539, k=4 0.3427"
+robustness_01_inputs,08,loose_countries,country-year,info,all,rows_modelled,8869.0,,,
+robustness_01_inputs,08,min_years_looser,country-period,F3,all,verdict,1.0,0.8,True,non_nuclear=[] added=[] dropped=[]
+robustness_01_inputs,08,min_years_looser,country-period,F3,all,tier_size,13.0,,,
+robustness_01_inputs,08,min_years_looser,country-period,info,all,ari_vs_reference,1.0,,,
+robustness_01_inputs,08,min_years_looser,country-period,info,all,rows_modelled,341.0,,,"{'Post-Cold War': 155, 'Cold War': 137, 'WWII': 49}"
+robustness_01_inputs,08,min_years_third,country-period,F3,all,verdict,1.0,0.8,True,non_nuclear=[] added=[] dropped=[]
+robustness_01_inputs,08,min_years_third,country-period,F3,all,tier_size,13.0,,,
+robustness_01_inputs,08,min_years_third,country-period,info,all,ari_vs_reference,1.0,,,
+robustness_01_inputs,08,min_years_third,country-period,info,all,rows_modelled,333.0,,,"{'Post-Cold War': 154, 'Cold War': 132, 'WWII': 47}"
+robustness_01_inputs,08,min_years_half,country-period,F3,all,verdict,0.9230769230769231,0.8,True,"non_nuclear=[] added=[] dropped=[('ISR', 'Post-Cold War')]"
+robustness_01_inputs,08,min_years_half,country-period,F3,all,tier_size,12.0,,,
+robustness_01_inputs,08,min_years_half,country-period,info,all,ari_vs_reference,0.9942114901168567,,,
+robustness_01_inputs,08,min_years_half,country-period,info,all,rows_modelled,316.0,,,"{'Post-Cold War': 153, 'Cold War': 120, 'WWII': 43}"
+robustness_01_inputs,07,total_gdp,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,07,total_gdp,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,07,total_gdp,country-year,F1,Post-Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,07,total_gdp,country-year,F1,Post-Cold War,tier_size,6.0,,,CHN FRN IND RUS UKG USA
+robustness_01_inputs,07,total_gdp,country-year,F2,Cold War,verdict,0.19875017524867664,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,07,total_gdp,country-year,F2,Cold War,pair_height,1.145669042207725,,,
+robustness_01_inputs,07,total_gdp,country-year,F2,Cold War,final_height,5.764367456653869,,,
+robustness_01_inputs,07,total_gdp,country-period,F3,all,verdict,0.9230769230769231,0.8,True,"non_nuclear=[] added=[] dropped=[('ISR', 'Post-Cold War')]"
+robustness_01_inputs,07,total_gdp,country-period,F3,all,tier_size,12.0,,,
+robustness_01_inputs,07,total_gdp,country-year,info,WWII,ari_vs_reference,0.8131279354903181,,,
+robustness_01_inputs,07,total_gdp,country-year,info,WWII,silhouette_at_ref_k,0.4442256462740349,,,
+robustness_01_inputs,07,total_gdp,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Cold War,ari_vs_reference,0.9162983539554245,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Cold War,silhouette_at_ref_k,0.4068123655103685,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Cold War,nuclear_distance_share,0.4318354413336096,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Cold War,distance_share_Demographic,0.11810029528300756,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Cold War,distance_share_Economic,0.18111057196206862,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Cold War,distance_share_Industrial-energetic,0.13248664325129245,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Cold War,distance_share_Military,0.5683024895036315,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Post-Cold War,ari_vs_reference,0.7919348609291137,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Post-Cold War,silhouette_at_ref_k,0.39264466855183905,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Post-Cold War,reselected_k,3.0,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Post-Cold War,nuclear_distance_share,0.43659151865908663,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Post-Cold War,distance_share_Demographic,0.1503217062478078,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Post-Cold War,distance_share_Economic,0.18857398272198095,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.10194077880191649,,,
+robustness_01_inputs,07,total_gdp,country-year,info,Post-Cold War,distance_share_Military,0.5591635322282948,,,
+robustness_01_inputs,07,total_gdp,country-period,info,all,ari_vs_reference,0.8265108277944605,,,
+robustness_01_inputs,07,total_gdp,country-period,info,all,silhouette_at_ref_k,0.37737407967005476,,,
+robustness_01_inputs,07,total_gdp,country-period,info,all,reselected_k,2.0,,,"silhouette k=2 0.3888, k=4 0.3774"
+robustness_01_inputs,07,total_gdp,country-year,info,all,rows_modelled,8829.0,,,
+robustness_01_inputs,02,per_year_centering,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,02,per_year_centering,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,02,per_year_centering,country-year,F1,Post-Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,02,per_year_centering,country-year,F1,Post-Cold War,tier_size,6.0,,,CHN FRN IND RUS UKG USA
+robustness_01_inputs,02,per_year_centering,country-year,F2,Cold War,verdict,0.12758086959272288,0.5,True,"mnn=True in_top=True evaluable=True top=['ALG', 'ARG', 'AUL', 'AUS', 'BEL', 'BNG', 'BRA', 'BUL', 'CAN', 'CHL', 'CHN', 'COL', 'CUB', 'CZE', 'DEN', 'DRV', 'EGY', 'FIN', 'FRN', 'GMY', 'GRC', 'HUN', 'IND', 'INS', 'IRN', 'IRQ', 'ISR', 'ITA', 'JPN', 'MAL', 'MEX', 'MOR', 'NIG', 'NOR', 'NTH', 'PAK', 'PER', 'PHI', 'POL', 'POR', 'PRK', 'ROK', 'ROM', 'RUS', 'SAF', 'SAU', 'SPN', 'SWD', 'SWZ', 'SYR', 'TAW', 'THI', 'TUR', 'UKG', 'USA', 'VEN', 'YEM', 'YUG']"
+robustness_01_inputs,02,per_year_centering,country-year,F2,Cold War,pair_height,1.8383312372110157,,,
+robustness_01_inputs,02,per_year_centering,country-year,F2,Cold War,final_height,14.409144906125274,,,
+robustness_01_inputs,02,per_year_centering,country-period,F3,all,verdict,0.9230769230769231,0.8,True,"non_nuclear=[] added=[] dropped=[('PAK', 'Post-Cold War')]"
+robustness_01_inputs,02,per_year_centering,country-period,F3,all,tier_size,12.0,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,WWII,ari_vs_reference,0.9743590242798252,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,WWII,silhouette_at_ref_k,0.4214413052203431,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Cold War,ari_vs_reference,0.7813752161819941,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Cold War,silhouette_at_ref_k,0.3991463123408525,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Cold War,nuclear_distance_share,0.4381799820054869,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Cold War,distance_share_Demographic,0.1243864421240749,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Cold War,distance_share_Economic,0.15592980049106547,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Cold War,distance_share_Industrial-energetic,0.14002832164853515,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Cold War,distance_share_Military,0.5796554357363245,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Post-Cold War,ari_vs_reference,0.8482394012861868,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Post-Cold War,silhouette_at_ref_k,0.4047796795688642,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Post-Cold War,reselected_k,4.0,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Post-Cold War,nuclear_distance_share,0.44436603515320006,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Post-Cold War,distance_share_Demographic,0.1567665825742436,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Post-Cold War,distance_share_Economic,0.16216085352069062,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.11008874614836973,,,
+robustness_01_inputs,02,per_year_centering,country-year,info,Post-Cold War,distance_share_Military,0.5709838177566959,,,
+robustness_01_inputs,02,per_year_centering,country-period,info,all,ari_vs_reference,0.6842556223934692,,,
+robustness_01_inputs,02,per_year_centering,country-period,info,all,silhouette_at_ref_k,0.354731052685147,,,
+robustness_01_inputs,02,per_year_centering,country-period,info,all,reselected_k,2.0,,,"silhouette k=2 0.3828, k=4 0.3547"
+robustness_01_inputs,02,per_year_centering,country-year,info,all,rows_modelled,8869.0,,,
+robustness_01_inputs,02,log_world_share,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,02,log_world_share,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,02,log_world_share,country-year,F1,Post-Cold War,verdict,0.75,0.8,False,"added=['ISR', 'PAK'] dropped=[]"
+robustness_01_inputs,02,log_world_share,country-year,F1,Post-Cold War,tier_size,8.0,,,CHN FRN IND ISR PAK RUS UKG USA
+robustness_01_inputs,02,log_world_share,country-year,F2,Cold War,verdict,0.12701295443228325,0.5,True,"mnn=True in_top=True evaluable=True top=['ALG', 'ARG', 'AUL', 'AUS', 'BEL', 'BRA', 'BUL', 'CAN', 'CHL', 'CHN', 'COL', 'CUB', 'CZE', 'DEN', 'EGY', 'FIN', 'FRN', 'GMY', 'GRC', 'HUN', 'IND', 'INS', 'IRE', 'IRN', 'IRQ', 'ISR', 'ITA', 'JPN', 'MAL', 'MEX', 'MOR', 'NIG', 'NOR', 'NTH', 'PAK', 'PER', 'PHI', 'POL', 'POR', 'PRK', 'ROK', 'ROM', 'RUS', 'SAF', 'SAU', 'SIN', 'SPN', 'SWD', 'SWZ', 'SYR', 'TAW', 'THI', 'TUR', 'UKG', 'USA', 'VEN', 'YUG']"
+robustness_01_inputs,02,log_world_share,country-year,F2,Cold War,pair_height,1.8363867433942722,,,
+robustness_01_inputs,02,log_world_share,country-year,F2,Cold War,final_height,14.458263344888483,,,
+robustness_01_inputs,02,log_world_share,country-period,F3,all,verdict,0.9285714285714286,0.8,True,"non_nuclear=[] added=[('USA', 'WWII')] dropped=[]"
+robustness_01_inputs,02,log_world_share,country-period,F3,all,tier_size,14.0,,,
+robustness_01_inputs,02,log_world_share,country-year,info,WWII,ari_vs_reference,0.6711401405268077,,,
+robustness_01_inputs,02,log_world_share,country-year,info,WWII,silhouette_at_ref_k,0.4375997522990219,,,
+robustness_01_inputs,02,log_world_share,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Cold War,ari_vs_reference,0.6813087180210431,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Cold War,silhouette_at_ref_k,0.41320752861694027,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Cold War,nuclear_distance_share,0.41339878626168947,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Cold War,distance_share_Demographic,0.14951101316584237,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Cold War,distance_share_Economic,0.14332387384555864,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Cold War,distance_share_Industrial-energetic,0.1368360428906674,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Cold War,distance_share_Military,0.5703290700979315,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Post-Cold War,ari_vs_reference,0.734666236265183,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Post-Cold War,silhouette_at_ref_k,0.3612653977244523,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Post-Cold War,reselected_k,3.0,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Post-Cold War,nuclear_distance_share,0.5052789756944709,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Post-Cold War,distance_share_Demographic,0.148238549303655,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Post-Cold War,distance_share_Economic,0.14081268748782166,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.08071129417433788,,,
+robustness_01_inputs,02,log_world_share,country-year,info,Post-Cold War,distance_share_Military,0.6302374690341853,,,
+robustness_01_inputs,02,log_world_share,country-period,info,all,ari_vs_reference,0.44478666146899276,,,
+robustness_01_inputs,02,log_world_share,country-period,info,all,silhouette_at_ref_k,0.3200317963316591,,,
+robustness_01_inputs,02,log_world_share,country-period,info,all,reselected_k,2.0,,,"silhouette k=2 0.3981, k=4 0.3200"
+robustness_01_inputs,02,log_world_share,country-year,info,all,rows_modelled,8869.0,,,
+robustness_01_inputs,07,total_trade,country-year,F1,Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,07,total_trade,country-year,F1,Cold War,tier_size,5.0,,,CHN FRN RUS UKG USA
+robustness_01_inputs,07,total_trade,country-year,F1,Post-Cold War,verdict,0.75,0.8,False,"added=['ISR', 'PAK'] dropped=[]"
+robustness_01_inputs,07,total_trade,country-year,F1,Post-Cold War,tier_size,8.0,,,CHN FRN IND ISR PAK RUS UKG USA
+robustness_01_inputs,07,total_trade,country-year,F2,Cold War,verdict,0.21921961493770356,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,07,total_trade,country-year,F2,Cold War,pair_height,1.2620859510822962,,,
+robustness_01_inputs,07,total_trade,country-year,F2,Cold War,final_height,5.757176206339691,,,
+robustness_01_inputs,07,total_trade,country-period,F3,all,verdict,1.0,0.8,True,non_nuclear=[] added=[] dropped=[]
+robustness_01_inputs,07,total_trade,country-period,F3,all,tier_size,13.0,,,
+robustness_01_inputs,07,total_trade,country-year,info,WWII,ari_vs_reference,0.9365211705723833,,,
+robustness_01_inputs,07,total_trade,country-year,info,WWII,silhouette_at_ref_k,0.4326456751657222,,,
+robustness_01_inputs,07,total_trade,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,07,total_trade,country-year,info,Cold War,ari_vs_reference,0.9433810764945324,,,
+robustness_01_inputs,07,total_trade,country-year,info,Cold War,silhouette_at_ref_k,0.3807230756144217,,,
+robustness_01_inputs,07,total_trade,country-year,info,Cold War,reselected_k,3.0,,,
+robustness_01_inputs,07,total_trade,country-year,info,Cold War,nuclear_distance_share,0.4810276275989856,,,
+robustness_01_inputs,07,total_trade,country-year,info,Cold War,distance_share_Demographic,0.13105697515824957,,,
+robustness_01_inputs,07,total_trade,country-year,info,Cold War,distance_share_Economic,0.0890044342045522,,,
+robustness_01_inputs,07,total_trade,country-year,info,Cold War,distance_share_Industrial-energetic,0.1473215006585401,,,
+robustness_01_inputs,07,total_trade,country-year,info,Cold War,distance_share_Military,0.6326170899786581,,,
+robustness_01_inputs,07,total_trade,country-year,info,Post-Cold War,ari_vs_reference,0.9322030346729584,,,
+robustness_01_inputs,07,total_trade,country-year,info,Post-Cold War,silhouette_at_ref_k,0.3931798910937524,,,
+robustness_01_inputs,07,total_trade,country-year,info,Post-Cold War,reselected_k,4.0,,,
+robustness_01_inputs,07,total_trade,country-year,info,Post-Cold War,nuclear_distance_share,0.511138111221078,,,
+robustness_01_inputs,07,total_trade,country-year,info,Post-Cold War,distance_share_Demographic,0.15284430552197703,,,
+robustness_01_inputs,07,total_trade,country-year,info,Post-Cold War,distance_share_Economic,0.09130325610838999,,,
+robustness_01_inputs,07,total_trade,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.1046309322067529,,,
+robustness_01_inputs,07,total_trade,country-year,info,Post-Cold War,distance_share_Military,0.6512215061628801,,,
+robustness_01_inputs,07,total_trade,country-period,info,all,ari_vs_reference,0.9127492690491898,,,
+robustness_01_inputs,07,total_trade,country-period,info,all,silhouette_at_ref_k,0.35152986171861206,,,
+robustness_01_inputs,07,total_trade,country-period,info,all,reselected_k,3.0,,,"silhouette k=2 0.3511, k=4 0.3515"
+robustness_01_inputs,07,total_trade,country-year,info,all,rows_modelled,8869.0,,,
+robustness_01_inputs,07,dimension_weighted,country-year,F1,Cold War,verdict,0.11627906976744186,0.8,False,"added=['ALG', 'ARG', 'AUL', 'AUS', 'BEL', 'BRA', 'BUL', 'CAN', 'CHL', 'CZE', 'DEN', 'EGY', 'FIN', 'GMY', 'GRC', 'HUN', 'IND', 'IRN', 'ISR', 'ITA', 'JPN', 'MEX', 'NIG', 'NOR', 'NTH', 'POL', 'POR', 'PRK', 'ROK', 'ROM', 'SAF', 'SPN', 'SWD', 'SWZ', 'THI', 'TUR', 'VEN', 'YUG'] dropped=[]"
+robustness_01_inputs,07,dimension_weighted,country-year,F1,Cold War,tier_size,43.0,,,ALG ARG AUL AUS BEL BRA BUL CAN CHL CHN CZE DEN EGY FIN FRN GMY GRC HUN IND IRN ISR ITA JPN MEX NIG NOR NTH POL POR PRK ROK ROM RUS SAF SPN SWD SWZ THI TUR UKG USA VEN YUG
+robustness_01_inputs,07,dimension_weighted,country-year,F1,Post-Cold War,verdict,1.0,0.8,True,added=[] dropped=[]
+robustness_01_inputs,07,dimension_weighted,country-year,F1,Post-Cold War,tier_size,6.0,,,CHN FRN IND RUS UKG USA
+robustness_01_inputs,07,dimension_weighted,country-year,F2,Cold War,verdict,0.24616890147674578,0.5,True,"mnn=True in_top=True evaluable=True top=['CHN', 'FRN', 'RUS', 'UKG', 'USA']"
+robustness_01_inputs,07,dimension_weighted,country-year,F2,Cold War,pair_height,0.8294704066761364,,,
+robustness_01_inputs,07,dimension_weighted,country-year,F2,Cold War,final_height,3.369517439856195,,,
+robustness_01_inputs,07,dimension_weighted,country-period,F3,all,verdict,0.9230769230769231,0.8,True,"non_nuclear=[] added=[] dropped=[('ISR', 'Post-Cold War')]"
+robustness_01_inputs,07,dimension_weighted,country-period,F3,all,tier_size,12.0,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,WWII,ari_vs_reference,0.8511377960288925,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,WWII,silhouette_at_ref_k,0.4301981514195633,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,WWII,reselected_k,2.0,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Cold War,ari_vs_reference,0.3398747760058599,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Cold War,silhouette_at_ref_k,0.2927785755482062,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Cold War,reselected_k,2.0,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Cold War,nuclear_distance_share,0.0290343143982036,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Cold War,distance_share_Demographic,0.20613161475323616,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Cold War,distance_share_Economic,0.26038005025744876,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Cold War,distance_share_Industrial-energetic,0.34070094890241276,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Cold War,distance_share_Military,0.19278738608690235,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Post-Cold War,ari_vs_reference,0.9278260346904524,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Post-Cold War,silhouette_at_ref_k,0.39573200165590877,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Post-Cold War,reselected_k,4.0,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Post-Cold War,nuclear_distance_share,0.4161015067027498,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Post-Cold War,distance_share_Demographic,0.20900521659536225,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Post-Cold War,distance_share_Economic,0.11644818667476083,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Post-Cold War,distance_share_Industrial-energetic,0.14328273853325932,,,
+robustness_01_inputs,07,dimension_weighted,country-year,info,Post-Cold War,distance_share_Military,0.5312638581966175,,,
+robustness_01_inputs,07,dimension_weighted,country-period,info,all,ari_vs_reference,0.9452539929850422,,,
+robustness_01_inputs,07,dimension_weighted,country-period,info,all,silhouette_at_ref_k,0.3479515199889112,,,
+robustness_01_inputs,07,dimension_weighted,country-period,info,all,reselected_k,2.0,,,"silhouette k=2 0.3588, k=4 0.3480"
+robustness_01_inputs,07,dimension_weighted,country-year,info,all,rows_modelled,8869.0,,,

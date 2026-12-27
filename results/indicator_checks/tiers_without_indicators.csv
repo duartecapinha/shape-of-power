@@ -1,0 +1,49 @@
+weights,indicators,period,states,jaccard_with_reference,added,dropped,members_half,members_ever
+weights rise,all ten,Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+weights rise,all ten,Post-Cold War,6,1.0,,,CHN FRN IND RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+weights rise,all ten,Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+weights rise,no GDP p.c.,Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+weights rise,no GDP p.c.,Post-Cold War,7,0.857,PAK,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND ISR PAK RUS UKG USA
+weights rise,no GDP p.c.,Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+weights rise,no urban pop.,Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+weights rise,no urban pop.,Post-Cold War,8,0.75,ISR PAK,,CHN FRN IND ISR PAK RUS UKG USA,CHN FRN IND ISR PAK RUS UKG USA
+weights rise,no urban pop.,Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+weights rise,no mil. personnel,Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+weights rise,no mil. personnel,Post-Cold War,7,0.857,ISR,,CHN FRN IND ISR RUS UKG USA,CHN FRN IND ISR PAK RUS UKG USA
+weights rise,no mil. personnel,Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+weights rise,no steel,Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+weights rise,no steel,Post-Cold War,8,0.75,ISR PAK,,CHN FRN IND ISR PAK RUS UKG USA,CHN FRN IND ISR PAK RUS UKG USA
+weights rise,no steel,Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+weights rise,"no GDP p.c., urban",Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+weights rise,"no GDP p.c., urban",Post-Cold War,8,0.75,ISR PAK,,CHN FRN IND ISR PAK RUS UKG USA,CHN FRN IND ISR PAK RUS UKG USA
+weights rise,"no GDP p.c., urban",Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+weights rise,"no GDP p.c., urban, personnel",Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+weights rise,"no GDP p.c., urban, personnel",Post-Cold War,7,0.857,ISR,,CHN FRN IND ISR RUS UKG USA,CHN FRN IND ISR PAK RUS UKG USA
+weights rise,"no GDP p.c., urban, personnel",Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+weights rise,"no GDP p.c., urban, personnel, steel",Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+weights rise,"no GDP p.c., urban, personnel, steel",Post-Cold War,8,0.75,ISR PAK,,CHN FRN IND ISR PAK RUS UKG USA,CHN FRN IND ISR PAK RUS UKG USA
+weights rise,"no GDP p.c., urban, personnel, steel",Modern,8,0.875,ISR,,CHN FRN IND ISR PAK RUS UKG USA,CHN FRN IND ISR PAK RUS UKG USA
+warheads at 10%,all ten,Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+warheads at 10%,all ten,Post-Cold War,6,1.0,,,CHN FRN IND RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,all ten,Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,no GDP p.c.,Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+warheads at 10%,no GDP p.c.,Post-Cold War,6,1.0,,,CHN FRN IND RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,no GDP p.c.,Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,no urban pop.,Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+warheads at 10%,no urban pop.,Post-Cold War,6,1.0,,,CHN FRN IND RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,no urban pop.,Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,no mil. personnel,Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+warheads at 10%,no mil. personnel,Post-Cold War,6,1.0,,,CHN FRN IND RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,no mil. personnel,Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,no steel,Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+warheads at 10%,no steel,Post-Cold War,7,0.857,PAK,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND ISR PAK RUS UKG USA
+warheads at 10%,no steel,Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,"no GDP p.c., urban",Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+warheads at 10%,"no GDP p.c., urban",Post-Cold War,6,1.0,,,CHN FRN IND RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,"no GDP p.c., urban",Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,"no GDP p.c., urban, personnel",Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+warheads at 10%,"no GDP p.c., urban, personnel",Post-Cold War,6,1.0,,,CHN FRN IND RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,"no GDP p.c., urban, personnel",Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,"no GDP p.c., urban, personnel, steel",Cold War,5,1.0,,,CHN FRN RUS UKG USA,CHN FRN RUS UKG USA
+warheads at 10%,"no GDP p.c., urban, personnel, steel",Post-Cold War,6,1.0,,,CHN FRN IND RUS UKG USA,CHN FRN IND PAK RUS UKG USA
+warheads at 10%,"no GDP p.c., urban, personnel, steel",Modern,7,1.0,,,CHN FRN IND PAK RUS UKG USA,CHN FRN IND PAK RUS UKG USA
