@@ -6,13 +6,19 @@ This is the code for the master's thesis *Make Polarity Quantifiable Again: A Ma
 
 There are two panels: a historical one (1939 to 2014) and a contemporary one (2015 to 2025). They come from different sources and are never joined into one series.
 
+## Two views of the same data
+
+**When does the distribution of power change?** Each year is described by how concentrated each capability is in the leading states, and similar years are grouped together. The model is not given the dates, yet the groups follow the calendar.
+
 ![The years 1939 to 2014 grouped into six clusters, which follow one another in calendar order, with breaks at 1945, 1955, 1970, 1993 and 2006](assets/year_regimes.png)
 
-*Years grouped by how each capability is concentrated in the leading states. The model is not given the dates. Only the 1993 break stays in place when the panel starts in 1928 instead of 1939.*
+The 1993 break is the most robust: it is the only one that stays in place when the panel starts in 1928.
 
-<img src="assets/cold_war_top_tier.png" width="600" alt="Dendrogram of the Cold War top tier: the United States and the USSR pair together, apart from China, France and the United Kingdom">
+**Which states resemble each other?** Countries are grouped by their ten capabilities. This is the top group of the Cold War, where the United States and the Soviet Union form a pair.
 
-*Similarity between the five states of the Cold War top tier. Membership of the tier depends on how the indicators are weighted; the pairing of the United States and the USSR is much more stable.*
+<img src="assets/cold_war_top_tier.png" width="420" alt="Dendrogram of the Cold War top tier: the United States and the USSR pair together, apart from China, France and the United Kingdom">
+
+The pair is one of the most stable results. Who else belongs to the group depends on how the indicators are weighted.
 
 ## Setup
 
