@@ -8,11 +8,16 @@ from bokeh.models import ColumnDataSource, Div, HoverTool, NumeralTickFormatter,
 from bokeh.plotting import figure
 
 from plots.country_style import (
-    FIGURE_WIDTH, LEGEND_FONT, apply_print_fonts, country_color, country_label, figure_title,
-    remove_outline,
+    FIGURE_WIDTH, apply_print_fonts, country_color, country_label, end_label, figure_title,
+    label_line_ends, remove_outline,
 )
 
 FIGURE_TITLE = 'Two States Have Held Nearly All Nuclear Warheads Since 1945'
+
+# Right margin for the names at the line ends ('USSR / Russia' is the longest),
+# and the plot area that keeps the figure at FIGURE_WIDTH and its old height.
+LABEL_WIDTH = 174
+FRAME_WIDTH, FRAME_HEIGHT = 1043, 412
 
 # Neutral dark for the combined line, so it belongs to neither country.
 COMBINED_COLOR = '#333333'
@@ -86,7 +91,7 @@ def create_warhead_concentration_plot(merged_df):
     p = figure(
         width=FIGURE_WIDTH,
         height=480,
-        # No panel title: the bold figure title above already names the chart and the legend names the series.
+        # No panel title: the bold figure title above already names the chart and the line ends name the series.
         title=None,
         x_axis_label='Year',
         y_axis_label='Share of global warheads',
@@ -95,21 +100,14 @@ def create_warhead_concentration_plot(merged_df):
         tools='pan,wheel_zoom,box_zoom,reset,save',
     )
 
-    p.line(x='year', y='usa_share', source=source, line_width=3.0, color=usa_color, legend_label=f'{us_label} share')
+    usa_line = p.line(x='year', y='usa_share', source=source, line_width=3.0, color=usa_color)
     usa_pts = p.scatter(x='year', y='usa_share', source=source, size=4, color=usa_color)
 
     # Without this line the reader cannot see the years in which USSR/Russia held more warheads than the US.
-    p.line(x='year', y='rf_share', source=source, line_width=3.0, color=rf_color, legend_label=f'{rf_label} share')
+    rf_line = p.line(x='year', y='rf_share', source=source, line_width=3.0, color=rf_color)
     rf_pts = p.scatter(x='year', y='rf_share', source=source, size=4, color=rf_color)
 
-    p.line(
-        x='year',
-        y='usa_rf_share',
-        source=source,
-        line_width=2.6,
-        color=COMBINED_COLOR,
-        legend_label=f'{us_label} + {rf_label} share',
-    )
+    usa_rf_line = p.line(x='year', y='usa_rf_share', source=source, line_width=2.6, color=COMBINED_COLOR)
     usa_rf_pts = p.scatter(x='year', y='usa_rf_share', source=source, size=4, color=COMBINED_COLOR)
 
     p.add_tools(HoverTool(
@@ -147,9 +145,19 @@ def create_warhead_concentration_plot(merged_df):
     apply_print_fonts(p)
     # Full-width panel: room for a tick every decade.
     p.xaxis.ticker.desired_num_ticks = 8
-    p.legend.location = 'bottom_right'
-    p.legend.click_policy = 'hide'
-    p.legend.label_text_font_size = LEGEND_FONT
+
+    p.frame_width, p.frame_height = FRAME_WIDTH, FRAME_HEIGHT
+    p.min_border_right = LABEL_WIDTH
+    label_line_ends(
+        p,
+        [
+            (usa_line, end_label('United States', 2014), usa_color),
+            # The one panel runs from the USSR to Russia, so this line keeps both names.
+            (rf_line, rf_label, rf_color),
+            (usa_rf_line, 'Both combined', COMBINED_COLOR),
+        ],
+        Range1d(out['year'].min(), out['year'].max()), Range1d(0, 1),
+    )
 
     title = figure_title(FIGURE_TITLE)
     return column(title, p)

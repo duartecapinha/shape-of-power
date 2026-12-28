@@ -20,9 +20,11 @@ METRIC_SCALE = 1e3
 METRIC_LABEL = 'Total population\n(millions)'
 
 FIGURE_TITLE = 'Population: China Leads Throughout, India Closes In (1939-2014)'
-# Plot-area width with y tick labels on the left panel only, measured so the
-# figure stays at FIGURE_WIDTH.
-SHARED_Y_FRAME_WIDTH = 365
+# Right margin per panel for the names at the line ends ('Indonesia' is the
+# longest, from the Cold War on), and the plot-area width with y tick labels on
+# the left panel only, measured so the figure stays at FIGURE_WIDTH.
+LABEL_WIDTHS = [110, 118, 118]
+SHARED_Y_FRAME_WIDTH = 268
 
 
 def prepare_line_data(data, top_n=10, min_data_threshold=0.7):
@@ -108,5 +110,6 @@ def create_total_population_distribution_plots(merged_df, top_n=10):
     return assemble_figure(
         FIGURE_TITLE, panels,
         shared_y=shared_line_range(panels), shared_y_frame_width=SHARED_Y_FRAME_WIDTH,
+        label_ends=True, label_widths=LABEL_WIDTHS,
     )
 

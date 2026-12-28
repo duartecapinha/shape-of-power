@@ -17,9 +17,9 @@ FIGURE_TITLE = (
     "Changing Global Material Capabilities: "
     "From US-Soviet Dominance to China's Rise (1939-2014)"
 )
-# Plot-area width with y tick labels on the left panel only, measured so the
-# figure stays at FIGURE_WIDTH.
-SHARED_Y_FRAME_WIDTH = 383
+# Plot-area width with y tick labels on the left panel only and the country
+# names beside the areas, measured so the figure stays at FIGURE_WIDTH.
+SHARED_Y_FRAME_WIDTH = 292
 
 
 def prepare_stacked_data(data, top_n=10, min_data_threshold=0.7):
@@ -141,4 +141,5 @@ def create_cinc_plots(merged_df, top_n=10):
     return assemble_figure(
         FIGURE_TITLE, panels, kind='area',
         shared_y=Range1d(0, 0.8), shared_y_frame_width=SHARED_Y_FRAME_WIDTH,
+        label_ends=True,
     )

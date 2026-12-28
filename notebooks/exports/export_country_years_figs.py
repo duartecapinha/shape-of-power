@@ -481,9 +481,12 @@ legend_seen = set()
 for col, (period, _) in enumerate(PERIODS.items(), start=1):
     pall = df_model[df_model["period"] == period]
     pbg = pall[~pall["country"].isin(traj_countries)]
-    fig.add_trace(go.Scattergl(x=pbg["PC1"], y=pbg["PC2"], mode="markers",
-                               marker=dict(size=5, color="#bdbdbd", opacity=0.40, line=dict(width=0)),
-                               hoverinfo="skip", showlegend=False), row=1, col=col)
+    # Scatter, not Scattergl: plotly draws WebGL traces above all others, so the
+    # grey points covered the coloured paths, and in this three-panel export it
+    # also shifted them to the right of their true PC1.
+    fig.add_trace(go.Scatter(x=pbg["PC1"], y=pbg["PC2"], mode="markers",
+                             marker=dict(size=5, color="#bdbdbd", opacity=0.40, line=dict(width=0)),
+                             hoverinfo="skip", showlegend=False), row=1, col=col)
     fig.add_hline(y=0, line=dict(color="#cccccc", width=0.5), row=1, col=col)
     fig.add_vline(x=0, line=dict(color="#cccccc", width=0.5), row=1, col=col)
     for country in traj_countries:

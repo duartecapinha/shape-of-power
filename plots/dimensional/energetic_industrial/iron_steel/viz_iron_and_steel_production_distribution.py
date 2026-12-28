@@ -19,6 +19,10 @@ METRIC_SCALE = 1e3
 METRIC_LABEL = 'Iron and steel production\n(million tons)'
 
 FIGURE_TITLE = 'Steel Production: From American Lead to Chinese Dominance (1939-2014)'
+# Right margin per panel for the names at the line ends ('South Korea' is the
+# longest, after 1991), and the plot width that keeps the figure at FIGURE_WIDTH.
+LABEL_WIDTHS = [110, 110, 146]
+FRAME_WIDTH = 242
 
 
 def prepare_line_data(data, top_n=10, min_data_threshold=0.7):
@@ -102,4 +106,8 @@ def create_iron_and_steel_production_distribution_plots(merged_df, top_n=10):
     ]
     # Independent y-axes (author, 2026-11-29): on one scale China's ~800 Mt
     # would flatten the WWII and Cold War panels.
-    return assemble_figure(FIGURE_TITLE, panels)
+    return assemble_figure(
+        FIGURE_TITLE, panels, label_ends=True, label_widths=LABEL_WIDTHS, frame_width=FRAME_WIDTH,
+        # Four year labels touch each other at this panel width.
+        max_year_labels=3,
+    )

@@ -5,10 +5,12 @@ Top-1/Top-2 shares for exports and imports by year.
 
 import pandas as pd
 from bokeh.layouts import column
-from bokeh.models import ColumnDataSource, HoverTool, Div
+from bokeh.models import ColumnDataSource, HoverTool, Div, Range1d
 from bokeh.plotting import figure
 
-from plots.country_style import FIGURE_TITLE_PT, PANEL_TITLE_PT, TEXT_PT, print_px, remove_outline
+from plots.country_style import (
+    FIGURE_TITLE_PT, PANEL_TITLE_PT, TEXT_PT, label_line_ends, print_px, remove_outline,
+)
 
 FIGURE_TITLE = 'Global Trade: A Wartime US Peak, Then Lasting Diffusion (1939-2014)'
 
@@ -21,6 +23,12 @@ FIGURE_WIDTH = 950
 # blue means the US in this chapter.
 TOP1_COLOR = '#333333'
 TOP2_COLOR = '#8a96a3'
+
+# Right margin for the names at the line ends, and the plot areas that keep the
+# figure at FIGURE_WIDTH and each panel at its old height.
+LABEL_WIDTH = 66
+FRAME_WIDTH = 818
+EXPORTS_FRAME_HEIGHT, IMPORTS_FRAME_HEIGHT = 253, 213
 
 
 def create_trade_concentration(merged_df):
@@ -75,8 +83,8 @@ def create_trade_concentration(merged_df):
         y_axis_label='Share of Global Exports',
         tools='pan,wheel_zoom,box_zoom,reset',
     )
-    p1_top1 = p1.line('year', 'top1_share', source=export_source, line_width=2.5, color=TOP1_COLOR, legend_label='Top 1 share')
-    p1_top2 = p1.line('year', 'top2_share', source=export_source, line_width=2.5, color=TOP2_COLOR, legend_label='Top 1 + 2 share')
+    p1_top1 = p1.line('year', 'top1_share', source=export_source, line_width=2.5, color=TOP1_COLOR)
+    p1_top2 = p1.line('year', 'top2_share', source=export_source, line_width=2.5, color=TOP2_COLOR)
     p1.add_tools(HoverTool(
         renderers=[p1_top1],
         tooltips=[
@@ -96,9 +104,6 @@ def create_trade_concentration(merged_df):
         ],
         mode='mouse',
     ))
-    p1.legend.location = 'top_right'
-    p1.legend.click_policy = 'hide'
-    p1.y_range.start = 0
     p1.xgrid.visible = False
     p1.ygrid.visible = False
 
@@ -108,15 +113,10 @@ def create_trade_concentration(merged_df):
         title='Share of Global Imports: Top 1 and Top 2',
         x_axis_label='Year',
         y_axis_label='Share of Global Imports',
-        x_range=p1.x_range,
         tools='pan,wheel_zoom,box_zoom,reset',
     )
     p2_top1 = p2.line('year', 'top1_share', source=import_source, line_width=2.5, color=TOP1_COLOR)
     p2_top2 = p2.line('year', 'top2_share', source=import_source, line_width=2.5, color=TOP2_COLOR)
-    # One legend for both panels (in the exports panel); each item also toggles
-    # the matching imports line.
-    p1.legend.items[0].renderers.append(p2_top1)
-    p1.legend.items[1].renderers.append(p2_top2)
     p2.add_tools(HoverTool(
         renderers=[p2_top1],
         tooltips=[
@@ -136,7 +136,6 @@ def create_trade_concentration(merged_df):
         ],
         mode='mouse',
     ))
-    p2.y_range.start = 0
     p2.xgrid.visible = False
     p2.ygrid.visible = False
 
@@ -146,7 +145,23 @@ def create_trade_concentration(merged_df):
         p.title.text_font_size = print_px(FIGURE_WIDTH, PANEL_TITLE_PT)
         p.axis.major_label_text_font_size = print_px(FIGURE_WIDTH, TEXT_PT)
         p.axis.axis_label_text_font_size = print_px(FIGURE_WIDTH, TEXT_PT)
-    p1.legend.label_text_font_size = print_px(FIGURE_WIDTH, TEXT_PT)
+
+    # Names at the line ends of both panels, not a legend. The axes keep the
+    # ranges Bokeh gives them: 5% beyond the years on each side, and shares from
+    # 0 to 5% above the peak.
+    years = export_shares['year']
+    margin = 0.05 * (years.max() - years.min())
+    x_range = Range1d(years.min() - margin, years.max() + margin)
+    for p, height, top1, top2, shares in (
+        (p1, EXPORTS_FRAME_HEIGHT, p1_top1, p1_top2, export_shares),
+        (p2, IMPORTS_FRAME_HEIGHT, p2_top1, p2_top2, import_shares),
+    ):
+        p.frame_width, p.frame_height = FRAME_WIDTH, height
+        p.min_border_right = LABEL_WIDTH
+        label_line_ends(
+            p, [(top1, 'Top 1', TOP1_COLOR), (top2, 'Top 1 + 2', TOP2_COLOR)],
+            x_range, Range1d(0, 1.05 * shares['top2_share'].max()), font=print_px(FIGURE_WIDTH, TEXT_PT),
+        )
 
     overall_title = Div(
         text=(

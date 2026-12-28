@@ -20,9 +20,9 @@ METRIC_SCALE = 1e9
 METRIC_LABEL = 'Military expenditure\n(constant US$, billions)'
 
 FIGURE_TITLE = 'Military Expenditure: From Superpower Rivalry to US Dominance (1939-2014)'
-# Plot-area width with y tick labels on the left panel only, measured so the
-# figure stays at FIGURE_WIDTH.
-SHARED_Y_FRAME_WIDTH = 371
+# Plot-area width with y tick labels on the left panel only and country names
+# at the line ends, measured so the figure stays at FIGURE_WIDTH.
+SHARED_Y_FRAME_WIDTH = 280
 
 
 def prepare_line_data(data, top_n=10, min_data_threshold=0.7):
@@ -108,4 +108,5 @@ def create_military_expenditure_distribution_plots(merged_df, top_n=10):
     return assemble_figure(
         FIGURE_TITLE, panels,
         shared_y=shared_line_range(panels), shared_y_frame_width=SHARED_Y_FRAME_WIDTH,
+        label_ends=True,
     )

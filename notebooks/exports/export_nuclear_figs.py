@@ -317,7 +317,7 @@ fig = go.Figure(go.Heatmap(
 ))
 annotate_cells(fig, fstat_tbl, ZMAX)
 # No subtitle: the caption says what the F-share is and how rows are ordered.
-apply_theme(fig, title="From 1945 On, Nuclear Weapons Draw the Top-Tier Line",
+apply_theme(fig, title="After the War, Nuclear Weapons Separate the Tiers Most",
             height=570, width=FSTAT_WIDTH, legend=False, margin_t=100)
 fig.update_xaxes(side="top", showgrid=False, ticks="", showline=False, zeroline=False)
 fig.update_yaxes(showgrid=False, ticks="", showline=False, zeroline=False, autorange="reversed")
@@ -385,7 +385,7 @@ apply_theme(fig, title="Removing Nuclear Moves the Early Breaks, Not the Late On
             height=300, width=ABL_WIDTH, legend=False, margin_t=70)
 fig.update_layout(
     yaxis=dict(tickmode="array", tickvals=[0, 1],
-               ticktext=["Without nuclear", "All 20 indicators"],
+               ticktext=["Without nuclear", "All 20 metrics"],
                range=[-0.8, 1.8], showgrid=False, zeroline=False, showline=False, ticks=""),
     xaxis=dict(title="Year", showgrid=False, zeroline=False,
                range=[int(years.min()) - 1, int(years.max()) + 1]),
@@ -417,7 +417,7 @@ fig = go.Figure(go.Heatmap(
 ))
 annotate_cells(fig, pcw, PCW_ZMAX)
 # No subtitle: the caption says what a cell is and that rows sum to 100%.
-apply_theme(fig, title="Warheads Hold Most States in the Post-Cold-War Top Tier",
+apply_theme(fig, title="Warheads Set Most Post-Cold-War Top-Tier States Apart",
             height=520, width=CONTRIB_WIDTH, legend=False, margin_t=80)
 fig.update_xaxes(side="bottom", tickangle=-45, showgrid=False, ticks="", showline=False, zeroline=False)
 fig.update_yaxes(showgrid=False, ticks="", showline=False, zeroline=False, autorange="reversed")

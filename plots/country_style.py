@@ -9,9 +9,11 @@ The eight major-power colours MUST stay identical to COUNTRY_STYLE in
 notebooks/viz.py, so the EDA figures match the modelling figures.
 """
 
+import numpy as np
 from bokeh.layouts import column, row
-from bokeh.models import Div, FixedTicker, Legend, LegendItem, Range1d
+from bokeh.models import Div, FixedTicker, Legend, LegendItem, Range1d, VArea
 from bokeh.plotting import figure
+from sklearn.isotonic import isotonic_regression
 
 
 # Majors, in legend order. Must match notebooks/viz.py COUNTRY_STYLE.
@@ -113,6 +115,14 @@ PANEL_FRAME_WIDTH = 340
 PANEL_GAP = 24              # px between panels, so tick labels don't touch the neighbour
 PANEL_FRAME_HEIGHT = 310
 
+# Names at the line ends instead of a legend. All in px.
+END_LABEL_SPACING = 24      # between label centres, so LEGEND_FONT text never touches
+END_LABEL_OFFSET = 18       # from the last point to the name; the connector uses this space
+END_LABEL_MAX_SHIFT = 4     # a label moved further than this gets a connector to its line
+END_LABEL_LOWEST = 8        # lowest label centre, clear of the year labels under the axis
+END_LABEL_WIDTH = 110       # right margin per panel: offset plus "Germany", measured
+END_LABEL_GAP = 12          # between panels; the label margin already separates them
+
 
 def country_color(country):
     if country not in COUNTRY_COLORS:
@@ -124,6 +134,16 @@ def country_color(country):
 
 def country_label(country):
     return DISPLAY_NAMES.get(country, country.replace('_', ' '))
+
+
+def end_label(country, last_year):
+    """Name at a line end: short, as in the modelling figures (US, UK, USSR or Russia).
+
+    Full names would take almost half of each panel's width at LEGEND_FONT.
+    """
+    if country == 'Russian Federation':
+        return 'USSR' if last_year <= 1991 else 'Russia'
+    return {'United States': 'US', 'United Kingdom': 'UK'}.get(country, country_label(country))
 
 
 def is_major(country):
@@ -356,12 +376,88 @@ def shared_line_range(panels, pad=0.04):
     return Range1d(0, top * (1 + pad))
 
 
-def assemble_figure(title_text, panels, kind='line', shared_y=None, shared_y_frame_width=None):
+def _label_heights(ends, low, high):
+    """Label heights in px for line ends sorted from lowest to highest.
+
+    Each label stays as close to its line end as possible, in the same order
+    and at least END_LABEL_SPACING apart. Subtracting the spacing already used
+    up turns "at least this far apart" into "never decreasing", which isotonic
+    regression solves with the least total squared movement.
+    """
+    steps = np.arange(len(ends)) * END_LABEL_SPACING
+    return isotonic_regression(np.array(ends) - steps, y_min=low, y_max=high - steps[-1]) + steps
+
+
+def _last_point(renderer):
+    """Last year and value of a line; for a stacked area, the middle of its band that year."""
+    data, glyph = renderer.data_source.data, renderer.glyph
+    if isinstance(glyph, VArea):
+        values = [(low + high) / 2 for low, high in zip(data[glyph.y1], data[glyph.y2])]
+    else:
+        values = data[glyph.y]
+    return [(x, v) for x, v in zip(data['year'], values) if v == v][-1]
+
+
+def label_line_ends(plot, lines, x_range, y_range, font=LEGEND_FONT):
+    """Write a name at the end of each line or stacked area, in its colour.
+
+    `lines` is a list of (renderer, name, colour). The ranges and the frame
+    size must be fixed: label distances are in px, and with automatic ranges
+    the labels themselves would stretch the axes.
+    """
+    plot.x_range, plot.y_range = x_range, y_range
+    x_per_px = (x_range.end - x_range.start) / plot.frame_width
+    y_per_px = (y_range.end - y_range.start) / plot.frame_height
+
+    ends = []
+    for renderer, name, color in lines:
+        year, value = _last_point(renderer)
+        ends.append((value, year, name, color))
+    ends.sort()
+    last_year = max(year for _, year, _, _ in ends)
+
+    ends_px = [(value - y_range.start) / y_per_px for value, *_ in ends]
+    heights = _label_heights(ends_px, low=END_LABEL_LOWEST, high=plot.frame_height)
+    for (value, year, name, color), end_px, height in zip(ends, ends_px, heights):
+        y = y_range.start + height * y_per_px
+        # level='annotation' is the one Bokeh draws outside the plot area too.
+        plot.text(
+            x=[last_year + END_LABEL_OFFSET * x_per_px], y=[y], text=[name],
+            text_color=color, text_font_size=font, text_baseline='middle', level='annotation',
+        )
+        if abs(height - end_px) > END_LABEL_MAX_SHIFT:
+            plot.segment(
+                x0=[year + 3 * x_per_px], y0=[value],
+                x1=[last_year + (END_LABEL_OFFSET - 3) * x_per_px], y1=[y],
+                line_color=color, line_width=1.5, level='annotation',
+            )
+
+
+def _label_country_ends(plot, renderers, y_range):
+    """label_line_ends for a period panel: short country names, axis from first to last year."""
+    years = [y for rs in renderers.values() for r in rs for y in r.data_source.data['year']]
+    first, last = min(years), max(years)
+    lines = [(rs[0], end_label(c, last), country_color(c)) for c, rs in renderers.items()]
+    label_line_ends(plot, lines, Range1d(first, last), y_range)
+
+
+def padded_line_range(renderers, pad=0.05):
+    """The y range Bokeh picks on its own (5% beyond the data on each side), as a fixed range."""
+    values = [v for rs in renderers.values() for r in rs for v in r.data_source.data[r.glyph.y] if v == v]
+    margin = pad * (max(values) - min(values))
+    return Range1d(min(values) - margin, max(values) + margin)
+
+
+def assemble_figure(title_text, panels, kind='line', shared_y=None, shared_y_frame_width=None,
+                    label_ends=False, label_widths=None, frame_width=None, max_year_labels=4):
     """Figure title, the period panels, and one shared legend in LEGEND_POSITION.
 
     `panels` is a list of (plot, {country: [renderers]}) pairs. Pass a range
     as `shared_y` (with the measured `shared_y_frame_width`) to put all panels
-    on one y scale.
+    on one y scale. With `label_ends` the names go at the line ends and there
+    is no legend: `label_widths` is the right margin of each panel, for names
+    longer than END_LABEL_WIDTH allows, and `frame_width` the plot width when
+    the panels keep their own y scales.
     """
     renderers = {}
     for _, panel_renderers in panels:
@@ -369,12 +465,23 @@ def assemble_figure(title_text, panels, kind='line', shared_y=None, shared_y_fra
             renderers.setdefault(country, []).extend(rs)
     plots = [plot for plot, _ in panels]
     for plot in plots:
-        _year_ticks(plot)
+        _year_ticks(plot, max_year_labels)
 
     if LEGEND_POSITION == 'bottom':
         _share_axis_titles(plots)
+    if frame_width is not None:
+        for plot in plots:
+            plot.frame_width = frame_width
     if shared_y is not None:
         _share_y_axis(plots, shared_y, shared_y_frame_width)
+
+    if label_ends:
+        widths = label_widths or [END_LABEL_WIDTH] * len(panels)
+        for (plot, panel_renderers), width in zip(panels, widths):
+            y_range = shared_y if shared_y is not None else padded_line_range(panel_renderers)
+            _label_country_ends(plot, panel_renderers, y_range)
+            plot.min_border_right = width
+        return column(figure_title(title_text), row(*plots, spacing=END_LABEL_GAP))
 
     if LEGEND_POSITION == 'right':
         # Grow the panels only if the legend column (entries + one gap row)

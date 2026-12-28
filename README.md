@@ -4,7 +4,7 @@ What structure does unsupervised learning find in the distribution of power amon
 
 This is the code for the master's thesis *Make Polarity Quantifiable Again: A Machine Learning Approach* (Data Science, Lusófona University, 2026). It applies principal component analysis and clustering to ten indicators of state capability, at the level of countries and at the level of years, and tests how far the results depend on the choices behind them.
 
-There are two panels: a historical one (1939 to 2014) and a contemporary one (2015 to 2025). They come from different sources and are never joined into one series.
+There are two panels: a historical one (1939 to 2014) and a contemporary one (2015 to 2024). They come from different sources and are never joined into one series.
 
 ## Two views of the same data
 

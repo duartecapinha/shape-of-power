@@ -297,7 +297,7 @@ for x, lab in ((xA, A), (xB, B)):
 margin_t = round(title_px * 2.4 + 8) + 40
 apply_theme(
     fig,
-    title="The Unipolar Moment Ends by Compression, Not Decline",
+    title="The US-China Gap Narrows as China Rises",
     height=600, width=SLOPE_WIDTH, legend=False, margin_t=margin_t,
 )
 fig.update_layout(
@@ -358,7 +358,7 @@ for r, feat in enumerate(fstat_pct.index):
 margin_t = round(title_px * 2.4 + 8) + 20
 apply_theme(
     fig,
-    title="Nuclear Becomes the Last Axis Standing",
+    title="Nuclear's Share of the Separation Grows After 2006",
     height=520, width=FSTAT_WIDTH, legend=False, margin_t=margin_t,
 )
 fig.update_xaxes(side="bottom", showgrid=False, ticks="", showline=False, zeroline=False)

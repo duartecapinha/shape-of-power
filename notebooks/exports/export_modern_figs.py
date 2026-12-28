@@ -1,5 +1,5 @@
 """
-Headless export of the modern-panel (2015-2025) figures for results section 5.6,
+Headless export of the modern-panel (2015-2024; no 2025 row is complete) figures for results section 5.6,
 plus a verification dump of every number the section cites.
 
 Replicates modeling_country_years_modern.ipynb exactly, and recomputes the legacy
@@ -122,7 +122,7 @@ L_modern = loadings_df(comps_m_aligned, var_m)
 # colour-bar ticks -1 / 0 / 1, and cell text dark or white by contrast.
 LOAD_WIDTH = 1180
 text_px, title_px = print_sizes(LOAD_WIDTH)
-load_titles = ["Legacy panel (1939-2014)", "Modern panel (2015-2025)"]
+load_titles = ["Legacy panel (1939-2014)", "Modern panel (2015-2024)"]
 fig = make_subplots(rows=1, cols=2, horizontal_spacing=0.04, subplot_titles=load_titles)
 for col, L in enumerate([L_legacy, L_modern], start=1):
     fig.add_trace(go.Heatmap(
@@ -159,7 +159,7 @@ for col, L in enumerate([L_legacy, L_modern], start=1):
 margin_t = round(title_px * 2.4 + 8) + 40
 apply_theme(
     fig,
-    title="The Same Leading Axes, Recovered From Independent Sources",
+    title="The Same Leading Axes, Recovered From Largely Separate Sources",
     height=560, width=LOAD_WIDTH, legend=False, margin_t=margin_t,
 )
 fig.update_layout(margin=dict(t=margin_t, l=round(text_px * 6.5), r=40, b=round(text_px * 2.5)))
@@ -295,7 +295,7 @@ margin_t = round(title_px * 2.4 + 8) + 40
 margin_b = round(2.9 * text_px + 30)
 apply_theme(
     fig,
-    title="Four Pairs and No Single Pole in the Modern Top Tier",
+    title="Four Pairs and No Single State Set Apart in the Modern Top Tier",
     height=560, width=TREE_WIDTH, legend=False, margin_t=margin_t, subtitle_size=text_px,
 )
 fig.update_xaxes(showticklabels=False, showgrid=False, zeroline=False, ticks="",
@@ -379,7 +379,7 @@ text_px, title_px = print_sizes(SCAT_WIDTH)
 margin_t = round(title_px * 2.4 + 8) + 40
 apply_theme(
     fig,
-    title="China Moves Past the US on the Size Axis (2015-2025)",
+    title="China Lies Beyond the US on the Size Axis (2015-2024)",
     height=600, width=SCAT_WIDTH, margin_t=margin_t,
 )
 # Axis titles in the country_years 03 style: colons, not dashes; PC2 on two
